@@ -1,69 +1,148 @@
-# Khidki (Angithi Alert)
+# Khidki | Angithi Alert
 
-Khidki (Angithi Alert) is a proactive winter safety check-in platform designed to reduce the risk of carbon monoxide (CO) poisoning associated with indoor coal-burning heating devices (*angithi* and similar solid-fuel heaters).
+**A winter safety check-in platform for households at risk of carbon monoxide exposure.**
 
-> **Important Safety Disclaimer:** Khidki is **not** a carbon monoxide detector and must **never** claim to verify household safety. It is a structured check-in, deterministic risk-triage, and escalation support platform.
+AWS Winter Hackathon · 17–20 December 2026 · Team of four
 
-## Purpose & Core Capabilities
+> **Development edition — Hamzah's branch.** This README tracks my contribution as project lead. The final submission README will consolidate all four contributors' verified work.
 
-- **Hindi Voice or Text Check-ins:** Collects structured household check-in inputs in Hindi via voice or text.
-- **Structured Extraction:** Uses an LLM strictly to extract structured fields from user responses—never to independently invent safety advice.
-- **Deterministic Safety Assessment:** Evaluates extracted signals using officially sourced, deterministic rules (missing responses or open-window claims never automatically classify indoor coal burning as safe; suspected CO exposure triggers an emergency response pathway).
-- **Verified Safety Messages & Escalations:** Delivers pre-verified safety guidance and escalation notifications using synthetic test households during development (SNS publication is treated as a dispatch attempt, not guaranteed delivery).
-- **Ward-Level Dashboard:** Aggregates anonymized/synthetic check-in status and risk indicators for monitoring.
+## The problem
 
-## Team & Responsibilities
+During cold winter nights, households may use coal-burning angithis indoors for warmth. Carbon monoxide is invisible and odorless, and dangerous exposure can go unnoticed. Khidki explores how proactive Hindi check-ins and structured escalation could help identify reported risky practices before they are overlooked.
 
-Hackathon window: **17–20 December 2026** (AWS Winter Hackathon).
+## Our proposed solution
 
-| Member | Role & Responsibilities |
-|---|---|
-| **Hamzah** | Architecture, AWS infrastructure, API contracts, integration, version control, CI/CD, QA, and deployment |
-| **Aditya Main** | AI/ML, Hindi voice processing, structured response extraction, deterministic safety engine, and rule verification |
-| **Aditya Singh** | Backend development |
-| **Shyam** | Frontend development and backend assistance |
+- Trigger household check-ins on scheduled or simulated cold-wave nights.
+- Collect replies in Hindi through text or browser-based voice.
+- Extract structured facts using AI, without allowing the model to invent safety advice.
+- Evaluate responses using deterministic, officially sourced rules and a safety-message verifier.
+- Publish controlled test escalation notifications and display reported risk on a ward dashboard.
 
-## Engineering & Development Strategy
+**Safety boundary:** Khidki is not a carbon monoxide detector and cannot confirm household safety. An open window does not make indoor coal burning safe. Missing or ambiguous responses remain unverified. Suspected exposure requires an emergency response pathway, not merely a routine notification. All demo household data is synthetic.
 
-- **Primary Implementer:** Antigravity
-- **Independent Reviewer:** Codex
-- **Final Approver:** Hamzah (architecture, commits, merges, PRs, and deployments)
-- **Docker-Free Testing & Packaging:** Local Python unit tests (`pytest`), AWS cloud integration testing, and ZIP-based Lambda deployment via AWS SAM with Lambda-compatible dependencies. Docker and WSL are **not** mandatory local workflow requirements.
-- **Windows-to-Linux Dependency Packaging:** AWS Lambda runs on Amazon Linux (`x86_64` / `arm64`). Pure-Python packages and AWS-provided `boto3`/`botocore` package cleanly via ZIP on Windows, whereas dependencies with compiled native extensions (for example `pydantic-core`, `cryptography`, or audio/ML binaries) must be packaged using Linux `manylinux` wheels or built in Linux CI (`ubuntu-latest`) rather than native Windows (`win_amd64`) wheels.
-- **Git & GitHub Workflow:**
-  - **Tooling:** Standard **Git CLI** (HTTPS with Git Credential Manager / browser-based authentication) is our version-control interface, and the **GitHub website** is used for pull requests and repository administration. GitHub CLI (`gh`) is **not** a mandatory dependency.
-  - **Branches:** `main` (stable release), `demo` (integration and testing), `hamzah` (Hamzah's development branch), plus future teammate branches `aditya-main` (AI/ML), `aditya-singh` (backend), and `shyam` (frontend). *(Only `main`, `demo`, and `hamzah` are created during Module 1C.)*
-  - **Lifecycle:** Antigravity implements on `hamzah` -> Codex independently reviews -> Hamzah approves changes -> reviewed changes are committed and pushed to `hamzah` -> completed modules are integrated into `demo` via Pull Request -> final tested releases are merged from `demo` into `main`. Individual commits/pushes and initial repository bootstrapping do not require Pull Requests. See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+## Proposed architecture
 
-## Repository Structure
-
-```text
-khidki/
-├── frontend/             # Frontend web dashboard
-├── backend/              # API handlers and backend services
-├── ai/                   # Hindi voice/text processing and structured extraction
-├── risk_engine/          # Deterministic safety rules and triage engine
-├── shared/               # Shared schemas, contracts, and utilities
-├── infrastructure/       # AWS SAM templates and deployment configs
-├── tests/                # Unit and integration tests
-├── data/
-│   └── synthetic/        # Synthetic household and test datasets only
-├── docs/
-│   ├── architecture/     # Architecture diagrams and system design docs
-│   ├── api/              # API contracts and payload schemas
-│   ├── decisions/        # Architecture Decision Records (ADRs)
-│   └── reports/          # Module verification and QA reports
-├── scripts/              # Local helper and validation scripts
-├── .env.example          # Environment variable template (no real secrets)
-├── .gitattributes        # Cross-platform line-ending consistency
-├── .gitignore            # Ignored secrets, venvs, caches, and build artifacts
-├── AGENTS.md             # AI agent rules, safety constraints, and workflow
-├── CONTRIBUTING.md       # Branching, review, and commit conventions
-└── README.md             # Project overview
+```mermaid
+flowchart TD
+    E[Scheduled or simulated trigger] --> L[Python Lambda]
+    U[Household web interface] --> A[API Gateway]
+    A --> L
+    L --> V[Hindi voice / text processing]
+    V --> X[AI structured extraction]
+    X --> R[Deterministic rules and verifier]
+    R --> L2[Assessment and escalation]
+    L2 --> D[(DynamoDB)]
+    L2 --> N[SNS test notification]
+    D --> W[Ward dashboard via API]
 ```
 
-## Development Status
+This is a conceptual design, not a deployed architecture. Detailed decisions and API contracts are subject to team review.
 
-- **Module 1A (Local Repository & Engineering Foundation):** Implemented and audited in Module 1B.
-- **Module 1C (Repository Finalisation & GitHub Migration):** Finalizing governance and preparing GitHub migration (`main`, `demo`, `hamzah`).
-- Application features, API contracts, and AWS infrastructure deployments have **not** started yet.
+## Team and ownership
+
+| Contributor | Responsibility | Branch |
+| --- | --- | --- |
+| **Hamzah** | Project lead, architecture, AWS infrastructure, API contracts, integration, GitHub, CI/CD, QA and deployment | `hamzah` |
+| Aditya Main | Hindi AI/ML, Transcribe and Polly, structured extraction, deterministic safety engine, source registry and 30-utterance evaluation | `aditya-main` (planned) |
+| Aditya Singh | Backend APIs, database operations and service integration | `aditya-singh` (planned) |
+| Shyam | Household interface, ward dashboard and backend assistance | `shyam` (planned) |
+
+Responsibilities describe assigned scope, not claims of completed implementation.
+
+## My contribution — Hamzah
+
+### Human-led work completed
+
+- Established the team responsibilities, development scope and approval workflow.
+- Set up the AWS account and GitHub repository.
+- Chose the three-branch foundation: stable `main`, integration `demo`, and personal `hamzah`.
+- Directed the repository foundation, engineering governance and privacy-safe Git migration.
+- Reviewed the independent audit findings and approved the corrected migration procedure.
+- Chose a Docker-free development approach using local Python tests and AWS cloud integration testing.
+
+### Currently learning and designing
+
+- AWS IAM, Lambda, API Gateway, DynamoDB, Boto3 and SAM.
+- Khidki's product workflow, system architecture and service boundaries.
+- Shared API contracts and deployment decisions before approving implementation.
+
+### My remaining responsibilities
+
+- Approve architecture and API contracts with teammates.
+- Establish and deploy the AWS infrastructure with least-privilege permissions.
+- Integrate backend, frontend, voice processing and safety-engine components.
+- Coordinate CI/CD, code reviews, cloud testing, cost monitoring and release QA.
+- Consolidate all contributors' documentation into the final submission README.
+
+## AI-assisted engineering disclosure
+
+This project uses AI coding assistance under human direction. Generated work is not represented as manually authored work.
+
+| Tool | Contribution to date |
+| --- | --- |
+| Antigravity | Implemented repository scaffolding, governance documentation and the approved Git migration. |
+| Codex | Independently audited the environment, repository, security and migration; identified a Git ancestry issue before execution and verified the final branch state. |
+| ChatGPT | Assisted with project planning, AWS learning guidance, module prompts, architecture discussion and this README update. |
+| Hamzah | Sets requirements, coordinates the team, learns the architecture, reviews findings and retains final approval responsibility. |
+
+Future AI-assisted implementation and review will be documented as work is completed.
+
+## Technology stack (proposed)
+
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React, AWS Amplify |
+| API and compute | API Gateway, Python, AWS Lambda |
+| Data | DynamoDB, S3, Boto3 |
+| AI and speech | Amazon Bedrock, Transcribe, Polly |
+| Events and alerts | EventBridge Scheduler, SNS |
+| Infrastructure and monitoring | AWS SAM, CloudFormation, IAM, CloudWatch |
+| Engineering | Git, GitHub, pytest, planned GitHub Actions |
+
+Service access, runtime selection and final architecture are still pending verification. Docker and WSL are not mandatory. Native dependencies must be packaged for the Lambda Linux runtime, not Windows.
+
+## Development progress
+
+- [x] M1A — Repository foundation
+- [x] M1B — Independent environment and engineering audit
+- [x] M1C — GitHub migration and governance
+- [x] M1D — Independent migration verification
+- [ ] M2 — Architecture design and approval (current phase)
+- [ ] M3 — Shared API contracts
+- [ ] M4 — AWS infrastructure
+- [ ] M5 — Data and storage
+- [ ] M6 — Backend integration
+- [ ] M7 — Notifications and scheduling
+- [ ] M8 — CI/CD
+- [ ] M9 — Deployment and team integration
+- [ ] M10 — Final QA and safety evaluation
+- [ ] M11 — Documentation and submission
+
+Module 1 passed independent Codex verification. AWS CLI authentication, service permissions, deployed application features and end-to-end tests are not yet verified. No live demo or performance results are claimed.
+
+## Repository layout
+
+| Directory | Purpose |
+| --- | --- |
+| `frontend/` | Household interface and ward dashboard |
+| `backend/` | API handlers and backend services |
+| `ai/` | Hindi speech and structured extraction |
+| `risk_engine/` | Deterministic safety rules and verifier |
+| `shared/` | Shared schemas and contracts |
+| `infrastructure/` | AWS SAM templates and deployment configuration |
+| `tests/` | Unit, integration and evaluation tests |
+| `data/synthetic/` | Synthetic demo records |
+| `docs/` | Architecture, API contracts, decisions and reports |
+| `scripts/` | Development and validation helpers |
+
+## Collaboration and release workflow
+
+Individual branches → reviewed pull requests into `demo` → tested release into `main`.
+
+Antigravity implements scoped tasks, Codex reviews independently, and Hamzah approves changes. Standard Git CLI and the GitHub website are sufficient. See [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for binding engineering and safety rules.
+
+Each contributor should keep a separate contribution record (recommended: `docs/contributions/<branch>.md`) so individual documentation can be merged without overwriting the shared root README. At submission, Hamzah will consolidate verified features, architecture, setup instructions, test evidence, individual contributions, AI assistance and limitations into a single polished README.
+
+---
+
+*Built for the AWS Winter Hackathon 2026. Work in progress; not a production emergency-response service.*
