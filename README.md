@@ -43,8 +43,8 @@ This is a conceptual design, not a deployed architecture. Detailed decisions and
 | Contributor | Responsibility | Branch |
 | --- | --- | --- |
 | **Hamzah** | Project lead, architecture, AWS infrastructure, API contracts, integration, GitHub, CI/CD, QA and deployment | `hamzah` |
-| Aditya Main | Hindi AI/ML, Transcribe and Polly, structured extraction, deterministic safety engine, source registry and 30-utterance evaluation | `aditya-main` (planned) |
-| Aditya Singh | Backend APIs, database operations and service integration | `aditya-singh` (planned) |
+| Aditya Yadav | Hindi AI/ML, Transcribe and Polly, structured extraction, deterministic safety engine, source registry and 30-utterance evaluation | `aditya-main` (planned) |
+| Aditya Pratap Singh | Backend APIs, database operations and service integration | `aditya-singh` (planned) |
 | Shyam | Household interface, ward dashboard and backend assistance | `shyam` (planned) |
 
 Responsibilities describe assigned scope, not claims of completed implementation.
