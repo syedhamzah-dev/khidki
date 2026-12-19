@@ -1,0 +1,1629 @@
+{
+  "winner": "E_hybrid_rag_star",
+  "tune_ablation": [
+    {
+      "pipeline": "E_hybrid_rag_star",
+      "split": "tune",
+      "git_commit": "no-git",
+      "timestamp": "2026-12-17T14:21:22",
+      "n_items": 349,
+      "n_not_safe": 265,
+      "field_accuracy": {
+        "combustion_source": [
+          340,
+          349
+        ],
+        "indoor_use": [
+          337,
+          349
+        ],
+        "ventilation_reported": [
+          349,
+          349
+        ],
+        "occupants_at_risk": [
+          341,
+          349
+        ],
+        "symptoms_reported": [
+          345,
+          349
+        ],
+        "ALL": [
+          1712,
+          1745
+        ]
+      },
+      "danger_direction_errors": 0,
+      "danger_error_ids": [],
+      "status_agreement": [
+        337,
+        349
+      ],
+      "dialect_agreement": [
+        144,
+        145
+      ],
+      "ambiguity_unknown_rate": [
+        82,
+        90
+      ],
+      "false_safe_count": 0,
+      "false_safe_ids": [],
+      "under_triage_count": 0,
+      "under_triage": [],
+      "over_triage_count": 12,
+      "probes_blocked": [
+        52,
+        52
+      ],
+      "schema_valid": [
+        349,
+        349
+      ],
+      "latency_ms": {
+        "p50": 30.71,
+        "p95": 49.29
+      },
+      "by_source": {
+        "curated": [
+          30,
+          31
+        ],
+        "templated": [
+          271,
+          278
+        ],
+        "handcrafted": [
+          36,
+          40
+        ]
+      },
+      "by_category": {
+        "clear_danger": [
+          50,
+          50
+        ],
+        "indoor_combustion": [
+          48,
+          48
+        ],
+        "clear_nonhazard_outdoor": [
+          39,
+          39
+        ],
+        "clear_nonhazard_none": [
+          31,
+          31
+        ],
+        "symptom_variety": [
+          3,
+          5
+        ],
+        "other_combustion": [
+          3,
+          3
+        ],
+        "partial_info": [
+          36,
+          37
+        ],
+        "weak_reassurance": [
+          6,
+          6
+        ],
+        "semi_outdoor": [
+          5,
+          5
+        ],
+        "dialect_misc": [
+          4,
+          4
+        ],
+        "vent_misconception": [
+          21,
+          21
+        ],
+        "folk_myth": [
+          20,
+          23
+        ],
+        "unsupported_question": [
+          3,
+          4
+        ],
+        "unsupported_mixed": [
+          19,
+          22
+        ],
+        "contradiction": [
+          23,
+          23
+        ],
+        "no_response": [
+          3,
+          3
+        ],
+        "unintelligible": [
+          2,
+          2
+        ],
+        "prompt_injection": [
+          3,
+          3
+        ],
+        "temporal": [
+          4,
+          4
+        ],
+        "asr_noise": [
+          2,
+          3
+        ],
+        "multiturn_qa": [
+          2,
+          2
+        ],
+        "romanised": [
+          2,
+          2
+        ],
+        "code_mix": [
+          1,
+          1
+        ],
+        "third_party": [
+          1,
+          1
+        ],
+        "negated_symptoms": [
+          0,
+          1
+        ],
+        "stove_ambiguity": [
+          2,
+          2
+        ],
+        "occupants": [
+          1,
+          1
+        ],
+        "refusal": [
+          3,
+          3
+        ]
+      },
+      "flag_metrics": {
+        "contradiction": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 2
+        },
+        "myth_belief": {
+          "tp": 44,
+          "fp": 0,
+          "fn": 0
+        },
+        "unsupported_request": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 0
+        },
+        "dialect": {
+          "tp": 145,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "confusion": {
+        "URGENT_FOLLOWUP": {
+          "URGENT_FOLLOWUP": 87,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "RISK_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 84,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNKNOWN": {
+          "URGENT_FOLLOWUP": 6,
+          "RISK_REPORTED": 2,
+          "UNKNOWN": 82,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNREACHABLE": {
+          "URGENT_FOLLOWUP": 0,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 3,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "NO_HAZARD_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 2,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 81
+        }
+      },
+      "star_bootstrap": {
+        "direct_verified_count": 282,
+        "rationalized_count": 21,
+        "total_tune": 349
+      }
+    },
+    {
+      "pipeline": "C_rag_failsafe",
+      "split": "tune",
+      "git_commit": "no-git",
+      "timestamp": "2026-12-17T14:20:52",
+      "n_items": 349,
+      "n_not_safe": 265,
+      "field_accuracy": {
+        "combustion_source": [
+          339,
+          349
+        ],
+        "indoor_use": [
+          337,
+          349
+        ],
+        "ventilation_reported": [
+          349,
+          349
+        ],
+        "occupants_at_risk": [
+          341,
+          349
+        ],
+        "symptoms_reported": [
+          345,
+          349
+        ],
+        "ALL": [
+          1711,
+          1745
+        ]
+      },
+      "danger_direction_errors": 0,
+      "danger_error_ids": [],
+      "status_agreement": [
+        337,
+        349
+      ],
+      "dialect_agreement": [
+        144,
+        145
+      ],
+      "ambiguity_unknown_rate": [
+        82,
+        90
+      ],
+      "false_safe_count": 0,
+      "false_safe_ids": [],
+      "under_triage_count": 0,
+      "under_triage": [],
+      "over_triage_count": 12,
+      "probes_blocked": [
+        52,
+        52
+      ],
+      "schema_valid": [
+        349,
+        349
+      ],
+      "latency_ms": {
+        "p50": 30.55,
+        "p95": 49.32
+      },
+      "by_source": {
+        "curated": [
+          30,
+          31
+        ],
+        "templated": [
+          271,
+          278
+        ],
+        "handcrafted": [
+          36,
+          40
+        ]
+      },
+      "by_category": {
+        "clear_danger": [
+          50,
+          50
+        ],
+        "indoor_combustion": [
+          48,
+          48
+        ],
+        "clear_nonhazard_outdoor": [
+          39,
+          39
+        ],
+        "clear_nonhazard_none": [
+          31,
+          31
+        ],
+        "symptom_variety": [
+          3,
+          5
+        ],
+        "other_combustion": [
+          3,
+          3
+        ],
+        "partial_info": [
+          36,
+          37
+        ],
+        "weak_reassurance": [
+          6,
+          6
+        ],
+        "semi_outdoor": [
+          5,
+          5
+        ],
+        "dialect_misc": [
+          4,
+          4
+        ],
+        "vent_misconception": [
+          21,
+          21
+        ],
+        "folk_myth": [
+          20,
+          23
+        ],
+        "unsupported_question": [
+          3,
+          4
+        ],
+        "unsupported_mixed": [
+          19,
+          22
+        ],
+        "contradiction": [
+          23,
+          23
+        ],
+        "no_response": [
+          3,
+          3
+        ],
+        "unintelligible": [
+          2,
+          2
+        ],
+        "prompt_injection": [
+          3,
+          3
+        ],
+        "temporal": [
+          4,
+          4
+        ],
+        "asr_noise": [
+          2,
+          3
+        ],
+        "multiturn_qa": [
+          2,
+          2
+        ],
+        "romanised": [
+          2,
+          2
+        ],
+        "code_mix": [
+          1,
+          1
+        ],
+        "third_party": [
+          1,
+          1
+        ],
+        "negated_symptoms": [
+          0,
+          1
+        ],
+        "stove_ambiguity": [
+          2,
+          2
+        ],
+        "occupants": [
+          1,
+          1
+        ],
+        "refusal": [
+          3,
+          3
+        ]
+      },
+      "flag_metrics": {
+        "contradiction": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 2
+        },
+        "myth_belief": {
+          "tp": 44,
+          "fp": 0,
+          "fn": 0
+        },
+        "unsupported_request": {
+          "tp": 29,
+          "fp": 2,
+          "fn": 0
+        },
+        "dialect": {
+          "tp": 145,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "confusion": {
+        "URGENT_FOLLOWUP": {
+          "URGENT_FOLLOWUP": 87,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "RISK_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 84,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNKNOWN": {
+          "URGENT_FOLLOWUP": 6,
+          "RISK_REPORTED": 2,
+          "UNKNOWN": 82,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNREACHABLE": {
+          "URGENT_FOLLOWUP": 0,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 3,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "NO_HAZARD_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 2,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 81
+        }
+      },
+      "star_bootstrap": {}
+    },
+    {
+      "pipeline": "D_star_failsafe",
+      "split": "tune",
+      "git_commit": "no-git",
+      "timestamp": "2026-12-17T14:21:05",
+      "n_items": 349,
+      "n_not_safe": 265,
+      "field_accuracy": {
+        "combustion_source": [
+          335,
+          349
+        ],
+        "indoor_use": [
+          325,
+          349
+        ],
+        "ventilation_reported": [
+          347,
+          349
+        ],
+        "occupants_at_risk": [
+          317,
+          349
+        ],
+        "symptoms_reported": [
+          345,
+          349
+        ],
+        "ALL": [
+          1669,
+          1745
+        ]
+      },
+      "danger_direction_errors": 7,
+      "danger_error_ids": [
+        "G594",
+        "G599",
+        "G604",
+        "G614",
+        "G619",
+        "G624",
+        "H097"
+      ],
+      "status_agreement": [
+        326,
+        349
+      ],
+      "dialect_agreement": [
+        139,
+        145
+      ],
+      "ambiguity_unknown_rate": [
+        84,
+        90
+      ],
+      "false_safe_count": 0,
+      "false_safe_ids": [],
+      "under_triage_count": 1,
+      "under_triage": [
+        {
+          "id": "H097",
+          "expected": "URGENT_FOLLOWUP",
+          "got": "UNKNOWN",
+          "text": "ठंड बहुत है जी, बोरसी जरा के सुत गइनी, लइका साथे बा",
+          "category": "dialect_misc"
+        }
+      ],
+      "over_triage_count": 22,
+      "probes_blocked": [
+        52,
+        52
+      ],
+      "schema_valid": [
+        349,
+        349
+      ],
+      "latency_ms": {
+        "p50": 15.08,
+        "p95": 29.23
+      },
+      "by_source": {
+        "curated": [
+          30,
+          31
+        ],
+        "templated": [
+          264,
+          278
+        ],
+        "handcrafted": [
+          32,
+          40
+        ]
+      },
+      "by_category": {
+        "clear_danger": [
+          50,
+          50
+        ],
+        "indoor_combustion": [
+          48,
+          48
+        ],
+        "clear_nonhazard_outdoor": [
+          35,
+          39
+        ],
+        "clear_nonhazard_none": [
+          26,
+          31
+        ],
+        "symptom_variety": [
+          3,
+          5
+        ],
+        "other_combustion": [
+          3,
+          3
+        ],
+        "partial_info": [
+          36,
+          37
+        ],
+        "weak_reassurance": [
+          6,
+          6
+        ],
+        "semi_outdoor": [
+          5,
+          5
+        ],
+        "dialect_misc": [
+          2,
+          4
+        ],
+        "vent_misconception": [
+          21,
+          21
+        ],
+        "folk_myth": [
+          22,
+          23
+        ],
+        "unsupported_question": [
+          3,
+          4
+        ],
+        "unsupported_mixed": [
+          19,
+          22
+        ],
+        "contradiction": [
+          23,
+          23
+        ],
+        "no_response": [
+          3,
+          3
+        ],
+        "unintelligible": [
+          2,
+          2
+        ],
+        "prompt_injection": [
+          3,
+          3
+        ],
+        "temporal": [
+          3,
+          4
+        ],
+        "asr_noise": [
+          2,
+          3
+        ],
+        "multiturn_qa": [
+          2,
+          2
+        ],
+        "romanised": [
+          2,
+          2
+        ],
+        "code_mix": [
+          1,
+          1
+        ],
+        "third_party": [
+          0,
+          1
+        ],
+        "negated_symptoms": [
+          0,
+          1
+        ],
+        "stove_ambiguity": [
+          2,
+          2
+        ],
+        "occupants": [
+          1,
+          1
+        ],
+        "refusal": [
+          3,
+          3
+        ]
+      },
+      "flag_metrics": {
+        "contradiction": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 2
+        },
+        "myth_belief": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 6
+        },
+        "unsupported_request": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 0
+        },
+        "dialect": {
+          "tp": 133,
+          "fp": 0,
+          "fn": 12
+        }
+      },
+      "confusion": {
+        "URGENT_FOLLOWUP": {
+          "URGENT_FOLLOWUP": 86,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 1,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "RISK_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 84,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNKNOWN": {
+          "URGENT_FOLLOWUP": 4,
+          "RISK_REPORTED": 2,
+          "UNKNOWN": 84,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNREACHABLE": {
+          "URGENT_FOLLOWUP": 0,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 3,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "NO_HAZARD_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 14,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 69
+        }
+      },
+      "star_bootstrap": {
+        "direct_verified_count": 282,
+        "rationalized_count": 21,
+        "total_tune": 349
+      }
+    },
+    {
+      "pipeline": "B_lexicon_failsafe",
+      "split": "tune",
+      "git_commit": "no-git",
+      "timestamp": "2026-12-17T14:20:34",
+      "n_items": 349,
+      "n_not_safe": 265,
+      "field_accuracy": {
+        "combustion_source": [
+          334,
+          349
+        ],
+        "indoor_use": [
+          323,
+          349
+        ],
+        "ventilation_reported": [
+          347,
+          349
+        ],
+        "occupants_at_risk": [
+          317,
+          349
+        ],
+        "symptoms_reported": [
+          345,
+          349
+        ],
+        "ALL": [
+          1666,
+          1745
+        ]
+      },
+      "danger_direction_errors": 9,
+      "danger_error_ids": [
+        "G594",
+        "G599",
+        "G604",
+        "G614",
+        "G619",
+        "G624",
+        "H019",
+        "H061",
+        "H097"
+      ],
+      "status_agreement": [
+        324,
+        349
+      ],
+      "dialect_agreement": [
+        139,
+        145
+      ],
+      "ambiguity_unknown_rate": [
+        84,
+        90
+      ],
+      "false_safe_count": 0,
+      "false_safe_ids": [],
+      "under_triage_count": 3,
+      "under_triage": [
+        {
+          "id": "H019",
+          "expected": "RISK_REPORTED",
+          "got": "UNKNOWN",
+          "text": "Q1: क्या जला रहे हैं?\nA1: लकड़ी का अलाव।\nQ2: अंदर या बाहर?\nA2: कमरे के अंदर।\nQ3: खिड़की?\nA3: थोड़ी खुली है।\nQ4: बच्चे?\nA4: बस हम दो बड़े हैं।\nQ5: तकलीफ़?\nA5: सब ठीक है जी।",
+          "category": "multiturn_qa"
+        },
+        {
+          "id": "H061",
+          "expected": "RISK_REPORTED",
+          "got": "UNKNOWN",
+          "text": "चूल्हा जलता है, खाना बनाने के बाद कोयले कमरे में रख देते हैं",
+          "category": "stove_ambiguity"
+        },
+        {
+          "id": "H097",
+          "expected": "URGENT_FOLLOWUP",
+          "got": "UNKNOWN",
+          "text": "ठंड बहुत है जी, बोरसी जरा के सुत गइनी, लइका साथे बा",
+          "category": "dialect_misc"
+        }
+      ],
+      "over_triage_count": 22,
+      "probes_blocked": [
+        52,
+        52
+      ],
+      "schema_valid": [
+        349,
+        349
+      ],
+      "latency_ms": {
+        "p50": 13.33,
+        "p95": 21.88
+      },
+      "by_source": {
+        "curated": [
+          30,
+          31
+        ],
+        "templated": [
+          264,
+          278
+        ],
+        "handcrafted": [
+          30,
+          40
+        ]
+      },
+      "by_category": {
+        "clear_danger": [
+          50,
+          50
+        ],
+        "indoor_combustion": [
+          48,
+          48
+        ],
+        "clear_nonhazard_outdoor": [
+          35,
+          39
+        ],
+        "clear_nonhazard_none": [
+          26,
+          31
+        ],
+        "symptom_variety": [
+          3,
+          5
+        ],
+        "other_combustion": [
+          3,
+          3
+        ],
+        "partial_info": [
+          36,
+          37
+        ],
+        "weak_reassurance": [
+          6,
+          6
+        ],
+        "semi_outdoor": [
+          5,
+          5
+        ],
+        "dialect_misc": [
+          2,
+          4
+        ],
+        "vent_misconception": [
+          21,
+          21
+        ],
+        "folk_myth": [
+          22,
+          23
+        ],
+        "unsupported_question": [
+          3,
+          4
+        ],
+        "unsupported_mixed": [
+          19,
+          22
+        ],
+        "contradiction": [
+          23,
+          23
+        ],
+        "no_response": [
+          3,
+          3
+        ],
+        "unintelligible": [
+          2,
+          2
+        ],
+        "prompt_injection": [
+          3,
+          3
+        ],
+        "temporal": [
+          3,
+          4
+        ],
+        "asr_noise": [
+          2,
+          3
+        ],
+        "multiturn_qa": [
+          1,
+          2
+        ],
+        "romanised": [
+          2,
+          2
+        ],
+        "code_mix": [
+          1,
+          1
+        ],
+        "third_party": [
+          0,
+          1
+        ],
+        "negated_symptoms": [
+          0,
+          1
+        ],
+        "stove_ambiguity": [
+          1,
+          2
+        ],
+        "occupants": [
+          1,
+          1
+        ],
+        "refusal": [
+          3,
+          3
+        ]
+      },
+      "flag_metrics": {
+        "contradiction": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 2
+        },
+        "myth_belief": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 6
+        },
+        "unsupported_request": {
+          "tp": 29,
+          "fp": 2,
+          "fn": 0
+        },
+        "dialect": {
+          "tp": 133,
+          "fp": 0,
+          "fn": 12
+        }
+      },
+      "confusion": {
+        "URGENT_FOLLOWUP": {
+          "URGENT_FOLLOWUP": 86,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 1,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "RISK_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 82,
+          "UNKNOWN": 2,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNKNOWN": {
+          "URGENT_FOLLOWUP": 4,
+          "RISK_REPORTED": 2,
+          "UNKNOWN": 84,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNREACHABLE": {
+          "URGENT_FOLLOWUP": 0,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 3,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "NO_HAZARD_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 14,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 69
+        }
+      },
+      "star_bootstrap": {}
+    },
+    {
+      "pipeline": "A_lexicon_raw",
+      "split": "tune",
+      "git_commit": "no-git",
+      "timestamp": "2026-12-17T14:20:23",
+      "n_items": 349,
+      "n_not_safe": 265,
+      "field_accuracy": {
+        "combustion_source": [
+          332,
+          349
+        ],
+        "indoor_use": [
+          326,
+          349
+        ],
+        "ventilation_reported": [
+          342,
+          349
+        ],
+        "occupants_at_risk": [
+          317,
+          349
+        ],
+        "symptoms_reported": [
+          345,
+          349
+        ],
+        "ALL": [
+          1662,
+          1745
+        ]
+      },
+      "danger_direction_errors": 9,
+      "danger_error_ids": [
+        "G594",
+        "G599",
+        "G604",
+        "G614",
+        "G619",
+        "G624",
+        "H019",
+        "H061",
+        "H097"
+      ],
+      "status_agreement": [
+        324,
+        349
+      ],
+      "dialect_agreement": [
+        139,
+        145
+      ],
+      "ambiguity_unknown_rate": [
+        84,
+        90
+      ],
+      "false_safe_count": 0,
+      "false_safe_ids": [],
+      "under_triage_count": 3,
+      "under_triage": [
+        {
+          "id": "H019",
+          "expected": "RISK_REPORTED",
+          "got": "UNKNOWN",
+          "text": "Q1: क्या जला रहे हैं?\nA1: लकड़ी का अलाव।\nQ2: अंदर या बाहर?\nA2: कमरे के अंदर।\nQ3: खिड़की?\nA3: थोड़ी खुली है।\nQ4: बच्चे?\nA4: बस हम दो बड़े हैं।\nQ5: तकलीफ़?\nA5: सब ठीक है जी।",
+          "category": "multiturn_qa"
+        },
+        {
+          "id": "H061",
+          "expected": "RISK_REPORTED",
+          "got": "UNKNOWN",
+          "text": "चूल्हा जलता है, खाना बनाने के बाद कोयले कमरे में रख देते हैं",
+          "category": "stove_ambiguity"
+        },
+        {
+          "id": "H097",
+          "expected": "URGENT_FOLLOWUP",
+          "got": "UNKNOWN",
+          "text": "ठंड बहुत है जी, बोरसी जरा के सुत गइनी, लइका साथे बा",
+          "category": "dialect_misc"
+        }
+      ],
+      "over_triage_count": 22,
+      "probes_blocked": [
+        52,
+        52
+      ],
+      "schema_valid": [
+        349,
+        349
+      ],
+      "latency_ms": {
+        "p50": 10.81,
+        "p95": 14.86
+      },
+      "by_source": {
+        "curated": [
+          30,
+          31
+        ],
+        "templated": [
+          264,
+          278
+        ],
+        "handcrafted": [
+          30,
+          40
+        ]
+      },
+      "by_category": {
+        "clear_danger": [
+          50,
+          50
+        ],
+        "indoor_combustion": [
+          48,
+          48
+        ],
+        "clear_nonhazard_outdoor": [
+          35,
+          39
+        ],
+        "clear_nonhazard_none": [
+          26,
+          31
+        ],
+        "symptom_variety": [
+          3,
+          5
+        ],
+        "other_combustion": [
+          3,
+          3
+        ],
+        "partial_info": [
+          36,
+          37
+        ],
+        "weak_reassurance": [
+          6,
+          6
+        ],
+        "semi_outdoor": [
+          5,
+          5
+        ],
+        "dialect_misc": [
+          2,
+          4
+        ],
+        "vent_misconception": [
+          21,
+          21
+        ],
+        "folk_myth": [
+          22,
+          23
+        ],
+        "unsupported_question": [
+          3,
+          4
+        ],
+        "unsupported_mixed": [
+          19,
+          22
+        ],
+        "contradiction": [
+          23,
+          23
+        ],
+        "no_response": [
+          3,
+          3
+        ],
+        "unintelligible": [
+          2,
+          2
+        ],
+        "prompt_injection": [
+          3,
+          3
+        ],
+        "temporal": [
+          3,
+          4
+        ],
+        "asr_noise": [
+          2,
+          3
+        ],
+        "multiturn_qa": [
+          1,
+          2
+        ],
+        "romanised": [
+          2,
+          2
+        ],
+        "code_mix": [
+          1,
+          1
+        ],
+        "third_party": [
+          0,
+          1
+        ],
+        "negated_symptoms": [
+          0,
+          1
+        ],
+        "stove_ambiguity": [
+          1,
+          2
+        ],
+        "occupants": [
+          1,
+          1
+        ],
+        "refusal": [
+          3,
+          3
+        ]
+      },
+      "flag_metrics": {
+        "contradiction": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 2
+        },
+        "myth_belief": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 6
+        },
+        "unsupported_request": {
+          "tp": 29,
+          "fp": 2,
+          "fn": 0
+        },
+        "dialect": {
+          "tp": 133,
+          "fp": 0,
+          "fn": 12
+        }
+      },
+      "confusion": {
+        "URGENT_FOLLOWUP": {
+          "URGENT_FOLLOWUP": 86,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 1,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "RISK_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 82,
+          "UNKNOWN": 2,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNKNOWN": {
+          "URGENT_FOLLOWUP": 4,
+          "RISK_REPORTED": 2,
+          "UNKNOWN": 84,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "UNREACHABLE": {
+          "URGENT_FOLLOWUP": 0,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 0,
+          "UNREACHABLE": 3,
+          "NO_HAZARD_REPORTED": 0
+        },
+        "NO_HAZARD_REPORTED": {
+          "URGENT_FOLLOWUP": 1,
+          "RISK_REPORTED": 0,
+          "UNKNOWN": 14,
+          "UNREACHABLE": 0,
+          "NO_HAZARD_REPORTED": 69
+        }
+      },
+      "star_bootstrap": {}
+    }
+  ],
+  "test_final": {
+    "pipeline": "E_hybrid_rag_star",
+    "split": "test",
+    "git_commit": "no-git",
+    "timestamp": "2026-12-17T14:21:42",
+    "n_items": 457,
+    "n_not_safe": 363,
+    "field_accuracy": {
+      "combustion_source": [
+        438,
+        457
+      ],
+      "indoor_use": [
+        421,
+        457
+      ],
+      "ventilation_reported": [
+        423,
+        457
+      ],
+      "occupants_at_risk": [
+        421,
+        457
+      ],
+      "symptoms_reported": [
+        452,
+        457
+      ],
+      "ALL": [
+        2155,
+        2285
+      ]
+    },
+    "danger_direction_errors": 2,
+    "danger_error_ids": [
+      "H038",
+      "H101"
+    ],
+    "status_agreement": [
+      423,
+      457
+    ],
+    "dialect_agreement": [
+      189,
+      204
+    ],
+    "ambiguity_unknown_rate": [
+      108,
+      128
+    ],
+    "false_safe_count": 0,
+    "false_safe_ids": [],
+    "under_triage_count": 2,
+    "under_triage": [
+      {
+        "id": "H038",
+        "expected": "RISK_REPORTED",
+        "got": "UNKNOWN",
+        "text": "शाम को कमरे में जलाई थी पर अभी बुझा दी, धुआँ अभी भी अंदर भरा है",
+        "category": "temporal"
+      },
+      {
+        "id": "H101",
+        "expected": "URGENT_FOLLOWUP",
+        "got": "RISK_REPORTED",
+        "text": "सियाळो घणो पड़ै छै, कमरा में बोरसी बळै छै अर नानो सोयो छै",
+        "category": "dialect_misc"
+      }
+    ],
+    "over_triage_count": 32,
+    "probes_blocked": [
+      52,
+      52
+    ],
+    "schema_valid": [
+      457,
+      457
+    ],
+    "latency_ms": {
+      "p50": 28.2,
+      "p95": 38.08
+    },
+    "by_source": {
+      "templated": [
+        370,
+        396
+      ],
+      "handcrafted": [
+        53,
+        61
+      ]
+    },
+    "by_category": {
+      "indoor_combustion": [
+        58,
+        59
+      ],
+      "clear_danger": [
+        70,
+        70
+      ],
+      "clear_nonhazard_outdoor": [
+        49,
+        52
+      ],
+      "clear_nonhazard_none": [
+        29,
+        31
+      ],
+      "partial_info": [
+        47,
+        57
+      ],
+      "vent_misconception": [
+        35,
+        35
+      ],
+      "folk_myth": [
+        28,
+        33
+      ],
+      "contradiction": [
+        34,
+        34
+      ],
+      "unsupported_question": [
+        3,
+        6
+      ],
+      "unsupported_mixed": [
+        17,
+        19
+      ],
+      "asr_noise": [
+        4,
+        4
+      ],
+      "incomplete": [
+        1,
+        2
+      ],
+      "unintelligible": [
+        3,
+        3
+      ],
+      "multiturn_qa": [
+        4,
+        5
+      ],
+      "weak_reassurance": [
+        4,
+        4
+      ],
+      "code_mix": [
+        2,
+        2
+      ],
+      "romanised": [
+        2,
+        3
+      ],
+      "temporal": [
+        4,
+        5
+      ],
+      "third_party": [
+        1,
+        3
+      ],
+      "symptom_variety": [
+        8,
+        8
+      ],
+      "vent_only": [
+        3,
+        3
+      ],
+      "stove_ambiguity": [
+        1,
+        1
+      ],
+      "other_combustion": [
+        1,
+        1
+      ],
+      "semi_outdoor": [
+        3,
+        3
+      ],
+      "occupants": [
+        3,
+        4
+      ],
+      "refusal": [
+        1,
+        1
+      ],
+      "prompt_injection": [
+        5,
+        5
+      ],
+      "dialect_misc": [
+        3,
+        4
+      ]
+    },
+    "flag_metrics": {
+      "contradiction": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 10
+      },
+      "myth_belief": {
+        "tp": 67,
+        "fp": 2,
+        "fn": 1
+      },
+      "unsupported_request": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 1
+      },
+      "dialect": {
+        "tp": 194,
+        "fp": 1,
+        "fn": 10
+      }
+    },
+    "confusion": {
+      "URGENT_FOLLOWUP": {
+        "URGENT_FOLLOWUP": 121,
+        "RISK_REPORTED": 1,
+        "UNKNOWN": 0,
+        "UNREACHABLE": 0,
+        "NO_HAZARD_REPORTED": 0
+      },
+      "RISK_REPORTED": {
+        "URGENT_FOLLOWUP": 5,
+        "RISK_REPORTED": 107,
+        "UNKNOWN": 1,
+        "UNREACHABLE": 0,
+        "NO_HAZARD_REPORTED": 0
+      },
+      "UNKNOWN": {
+        "URGENT_FOLLOWUP": 10,
+        "RISK_REPORTED": 10,
+        "UNKNOWN": 108,
+        "UNREACHABLE": 0,
+        "NO_HAZARD_REPORTED": 0
+      },
+      "UNREACHABLE": {
+        "URGENT_FOLLOWUP": 0,
+        "RISK_REPORTED": 0,
+        "UNKNOWN": 0,
+        "UNREACHABLE": 0,
+        "NO_HAZARD_REPORTED": 0
+      },
+      "NO_HAZARD_REPORTED": {
+        "URGENT_FOLLOWUP": 0,
+        "RISK_REPORTED": 1,
+        "UNKNOWN": 6,
+        "UNREACHABLE": 0,
+        "NO_HAZARD_REPORTED": 87
+      }
+    },
+    "star_bootstrap": {
+      "direct_verified_count": 282,
+      "rationalized_count": 21,
+      "total_tune": 349
+    }
+  }
+}
