@@ -1,0 +1,502 @@
+[
+  {
+    "text": "Ravi ka humour best hai usko vulgarity ki need nahi padti joke funny banane ke liye Although main Samay ka hater nahi hu par mujhe Ravi type ki comedy better lagti",
+    "intent": "Humor",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Apko kya in insaan ko PAPPU samjhe ho?",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Op sunny, 1no. Nice mast",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "robotic culture se job lose hongi job ni hoga to jarurte puri ni hongi har aadmi khud ko utna devolope ni kr skta jitna chahiye so jarurte pura krne ke liye sb chori wagaira wagaira krenge isliye robotic culture so bad",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "O bhai Not good bro bekar hai sach me",
+    "intent": "Criticism",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bohot hi bdhiya",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Level of editing bhai",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ruchi and piyush channel mein video kyu nahi aa raha hai please jaldi video bana oo Ruchi and piyush channel par",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Light to jala kamre ki bhai",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "7:18 bheya app ko security nehi chahiye kya",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bht hi cute bacha ha MASHAALLAH ALLAH PAK ials bache ko naik bnaey duniya ki wo kamyabi ata krr js se ALLAH b is bache se isk walden se razi hjaey ameen sumameen",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ranveer, bhut acha video tha and ap hate krne walo ko bhulo, jo apko pasand krte hai unke bareme agr sochoge toh jada behtar rahega and Apka pod cast hme bhut acha laga. Aise pod cast ap laate rehna",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aapko Maine subscribe Kar Diya",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir please video baney india me come salary vale log bhut he to ho investment kasie kare",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "7th me dikte to nahi aade bache recharge hoker 2% honi chahiye to frise1% bhache vapas low battery's aaygye",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Burger machine dalna chahie na red wali",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Nice sister ap bhut achi video bnati ho aj s maine apko join kiya h",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Masha Allah bahut khushi hoi falak ko dekh ke Allah talah har aulad ko apni walidein ki ankhu ka noor banaye ameen",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir, aap hamary behalf pr apply krwa skty hain successfully? Like consultation",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bohot sahi Help chahiye hai bohot mehnat ki",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Manoj bhai hm bhi vlog banana chahta hu hmse hone payega ya nhi",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Gen G tandap se sarkar ka jit hog ya nahin?",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aur sab to theek hai bhabhi Agrawal ji aapke pass koi job karte Hain to usko job se kyon nikaalte Ho aap Idea block kyon karte ho driver okay Sania ke bataiye humko",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "but ye dhruv rath ke sath bodcast kue nahi kar sakte",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "m chhata huun ki m bhi ek motivater bnuu logo ko utsaahit kruu unme woo Josh jagaaun Joo unko jeevan m sfal hone m sahayak hoo lekin us k liye pehle m khud kuch BN na chhata ek example create krna chhata huun woo dhongi babao ki trah nhi Jo khud 2usri fail hote h aur apni sharan m aaye logo ko verdaan k rup m bdii bdii degree gift KR dete h 1 question ek wqt m ek ka'am kroo toh slow ek wqt m 3 ka'am kroo toh mistake hoo jaati h toh muje slow bnaa rehna chaaiye yaa yaa fr fast",
+    "intent": "Complaint",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir please make a video on Students Agar padhenge nhi to competative exam kaise pass karenge Please unko motivation ki zarroorat h Please sir",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir please aap lord Vitthal aur Rakhumai ki drawing bana sakte ho kya",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Mai upse wala hoon raat ko ayya hoon",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Manoj bhai ek baar moon zoom test karke dikhao",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aaj aapka gaana Manzoore Nazar 95.0 FM pe top 10 gaano mein 9 th position pe aaya hai",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Krishna ki wajah se hi show mein maza aata he Par sab bahot achhe he",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bhaiya mere pass body slim waali hai lekin mujhe clothing ke baare jyda pata nahi mein issi ke wajah se kahi nahi jata hu plz help me",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Rohit Sharma ne india ki team ka T20 khele na Tarika badal diya kaun kaun mere baat se sahmat hai comment karo",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bhai wo sensored part release kro",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Kuch bhi dikhte hai",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aapka kitchen nahi he kya or gas stove v. Open kitchen achha he fir v kitchen kabhi nahi dekhi he isliye pucha.",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir mujhe Khush rhna apne parents ko bhut khushi dena or bs shaanti or bs free mind rhna h bs present ke bare me sochna sir be present kese rhe sir please sir help me future ki bhut tension hoti h yr sir",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "1-2 min ki power ko battery se nahi de sakte thee kya pump ko jaise hamare ghar mea inverter kartha hai",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "So sweet lady. Ek aur dekna parega video ko",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Vaise ek baat hai. Hum apni history ko question karte hai doubt karte hai. However, joh hume school or college me padhaya jata hai ya phir west je joh hum seekh te hai usko kabhi question nahi karte. Lets take a very basic example from maths. Counting 0 to 9 hi kyu hai. 22 4 hi kyu hai. I mean even this education has been passed from somewhere and we accept it the way it is but will always doubt our own culture!",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "itne difficult words use karna band karo yaar. video khatm honey ke baad karna kya hai yahi ni pata hota hai. belly fat badhta jaa raha hai. kyaa karein yaar",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "copyright nhi marga didi",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Jo bhi se like Karega usko vah Sikh Jaega edit karna.",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bhagwat geeta jivan ka saar hai jivan ke logo ke har mushkil ka hal jai shree vishnu hari",
+    "intent": "Complaint",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Nhi vo nhi got me rolling",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bohot mehnat ki hai Thumbnail change karo please aaj kal",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Please didi answer krdo please ap blink ho ya army agar ap nhi dono hai to bata do please",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Tarika batao please daar lagta hai",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Akshada didi aur Umesh bhaiya aap mujhe yah batao ki anda khane ke bad Mandir Kaun jata hai",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Pragati verma tum bilkul achi nhi ho samjhi",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Pihu didi you are looking very preety",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "May ur friendship remain forever n ever Aise he khush raha karo Love u guyz",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aap hain lowering the standards of standup",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ja bhai ja.pruthvi se Gayab ho ja",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Meri mummy to kah rahi thi kabhi bhi train wali chai nahin pini chahie kyunki usmein bahut sare kide hote Hain isiliye chahie humko khud banaa lijiye nahin to kabhi bhi nahin humko nahin leni chahie",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Hairstyle video share karo na please",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Snake dekh k toh sahi dar lagta hai Yummy samosa",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Jaipur mein yah kahan per hai aur fees kya hai",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Background music Bhai ye phone kahan se liya? dosto",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ye film badi dukh bhari",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Good very well my friend (bahut badiya mere dost",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "are nischay bhaiya, please dedo mereko bhot jarrurat hai wese bhi mere pas phone nhii hai online class ke liye hai but woh chalta nhi hai tooti screen hai please mereko dedo agar do toh mujhe apka yeh aaesan kabhi nhi bhulungi and love your vlogs so much",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Please can you come to Muslim please app Muslim ho jao Allah app ko Dak raha ha",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sacchi Dosti to ise kahate Hain ladki ke liye kisi dost ko chhodana achcha nahin ladki chhod jayegi lekin dost kabhi nahin",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Rahul Vai Main Kolkata se hoon aur main inke bare mein suna tha Magar apke show mein dekh kar inke bare me pura bichar sunkar dil garden garden ho gaya. Thanks for this interview and information",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "bhai aap yaha big fan",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Kisko lagta tha ye south Indian",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Beta .galatfahmi me hai tu.sare leader vestige leave karke ok life care me a rahe hai",
+    "intent": "Criticism",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Sir G Pakistan se Portugal visit visa ka ketna expenses Hoga janab",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bahut mast hai bhaiya ji",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Videos mai jo ap practical work betatay ho wo mujay acha lagta hai",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Mujhe do it ko mee",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Zomato ka aad kissko kissko aaya like maro",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Haan bilkul. Samjhdar log yehi comment kr rhe hai ke pta nahi kyu AshneerGrover inke saath podcast kr rha hai.",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Didi video tha bohot mast mast",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Itna kyon fatata hai Piyush",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Kamal hai Yeh kaise kaam karta hai? dekho bhai",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Di aap kya kya karti ho plz batao",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Suraj bhai salman khan ka bade fan dikhane ki jarurat nahi hai salman ke naatak pure industry aur logo ko pata hai fan hona jaruri hai lekin itna nahi",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Kiya he use honey ko buy mystery boxes",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Verymuch relevant at this point Banngladesh kahte hue vi ghinn aati hai Start 2nd warfront frm eastern front too right now",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Tm kro to roast voh kre to btmizi or elvish kisi 4 kutty sath mn ly k phirta hy or bacho ko maarta hy kisi din public mn Tum ny maar khani hy",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "bhai ka swag hai",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Mam mane apki diet se 4 kg loss kiya but ab stuk ho gaya hi",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "ASUS agar ap ye msg dekh rahe ho please please launch some budget phones Hum kab tak Zenfone Max Pro M1 use kare",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ujjwal bhai GTA5 ki video bhi daal do",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Udana itta asan nahi hai maidan",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Thik thak movie tha, far better than raja aur rani ki prem kahani",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Aisa video pehli baar dekha Kya haal hai admin? aapki awaz",
+    "intent": "Question",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Ye video mast hai Lakshay bhai aise hi banane ki koshish karo maza aaya shuru se aakhiri tak engaged raha mein",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "bhai nonveg bhi try karo",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bhai 2no ki jodhi bindas",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Shivam bhai zebronics nitro pro review karo",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Wa bhai wa kya video he",
+    "intent": "Appreciation",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Yaar itna gussa aata he",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Please didi aap challange world biggest choclate challange hi karna please request",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Usne fight kiya thee yese thodi naa bola",
+    "intent": "Neutral",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bro sachi aap ki life ko ek hi baat bolni chahiye \"yeh zindagi na milegi dobara\" Or jo tower ki kosa h na bichara khude ae bhaaj jaga ib japan te",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bablu ke sath prank karo please",
+    "intent": "Request",
+    "source": "Yugrathee28/Hinglish-dataset"
+  },
+  {
+    "text": "Bhai jyada delhi kai nakli paneer aur cheese na kha bhai Loose motions ho jayega",
+    "intent": "Criticism",
+    "source": "Yugrathee28/Hinglish-dataset"
+  }
+]

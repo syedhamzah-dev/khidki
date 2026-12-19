@@ -1,0 +1,3 @@
+{
+  "tests/test_release_package.py::test_step6_package_hashes_and_historical_preservation": true
+}

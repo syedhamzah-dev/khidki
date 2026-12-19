@@ -1,0 +1,1602 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Which of the following is/are arboviral diseases -a) Japanese encephalitisb) Denguec) Yellow feverd) Hand-foot-mouth diseasee) Rocky montain spotted fever\nA. ab\nB. abc\nC. acd\nD. bcd"
+      },
+      {
+        "role": "assistant",
+        "content": "The correct answer is B: abc. Japanese encephalitis, Dengue, and Yellow fever are all arboviral diseases as they are transmitted by mosquitoes. Hand-foot-mouth disease is caused by Enteroviruses and not spread by arthropod vectors, while Rocky Mountain spotted fever is a bacterial infection spread by ticks, not a viral infection."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 22-year-old man presents with a symmetrical rash over his shoulders and knees, accompanied by severe itching and a burning sensation. He also experiences recurrent episodes of diarrhea and greasy, foul-smelling stools. His laboratory results show hemoglobin concentration of 10.2 g/dL and mean corpuscular volume of 63.2 μm3. Considering these symptoms and laboratory findings, what is the most appropriate pharmacotherapy to treat his skin condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the symptoms described and the laboratory findings, the most appropriate pharmacotherapy for treating this 22-year-old man's skin condition, which is likely dermatitis herpetiformis associated with celiac disease, is dapsone. Dapsone is effective in quickly addressing the itching and rash associated with dermatitis herpetiformis. This treatment should be combined with a gluten-free diet to manage the underlying cause and support long-term symptom improvement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What are the characteristics and prognosis of right-sided and left-sided colon carcinoma, and which is the most common site for colon cancer?"
+      },
+      {
+        "role": "assistant",
+        "content": "Right-sided and left-sided colon carcinomas have distinct characteristics and implications for prognosis due to their location in the colon. \n\n**Right-Sided Colon Cancer:**\n- **Location:** This cancer is typically found in the ascending colon and the cecum.\n- **Symptoms:** It tends to present with subtle symptoms such as anemia from chronic blood loss rather than obvious gastrointestinal symptoms. This can be due to the more spacious and thinner-walled nature of the ascending colon, allowing tumors to grow and become quite large before causing obstruction.\n- **Demographics:** It is often seen in older adults.\n- **Prognosis:** Right-sided colon cancers are frequently diagnosed at a later stage due to less noticeable symptoms, which generally leads to a poorer prognosis compared to left-sided colon cancers.\n\n**Left-Sided Colon Cancer:**\n- **Location:** These are located in the descending colon, sigmoid colon, and rectum.\n- **Symptoms:** The symptoms are more pronounced, including changes in bowel habits, visible bleeding, and potential obstruction due to the 'napkin-ring' type growth pattern of the tumors, which constrict the bowel.\n- **Prognosis:** Because the symptoms are more apparent, left-sided colon cancers are often diagnosed earlier, contributing to a generally better prognosis than right-sided cancers.\n\n**Most Common Site for Colon Cancer:**\nThe rectosigmoid region has traditionally been the most common site for colon cancer. However, there’s an increasing number of cases observed more proximally in the colon, especially in the right side, such as in the ascending colon. This shift underscores the importance of staying up-to-date with epidemiological data as trends can evolve over time.\n\nOverall, while location influences diagnosis timing and symptom presentation, the biological behavior of the tumor itself is a significant factor in prognosis. Each case may exhibit unique characteristics despite these general distinctions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 10-month-old girl has irritability and a rash with a 4-day history, flaccid transparent blisters, and brown crusts on her skin. Application of a shear force to normal skin causes sloughing. What is the most likely underlying cause of this patient's condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely underlying cause of this patient's condition is the action of toxins from Staphylococcus aureus bacteria, leading to Staphylococcal Scalded Skin Syndrome (SSSS). These bacteria produce exfoliative toxins that damage proteins in the skin called desmoglein-1, which are crucial for maintaining skin integrity. This results in the blistering and skin sloughing observed in this young girl, indicated by the positive Nikolsky sign."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 4-year-old girl presents with diarrhea and vomiting for 5 days, petechiae on the skin, and laboratory studies revealing anemia, thrombocytopenia, and renal impairment. Given this presentation, what is the most likely underlying cause of her condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely underlying cause of the 4-year-old girl's condition is an infection with Shiga toxin-producing Escherichia coli (commonly known as E. coli). This type of bacterial infection is known to precipitate Hemolytic Uremic Syndrome (HUS), which is characterized by the triad of symptoms observed in the girl: hemolytic anemia, thrombocytopenia, and renal impairment. Her initial gastrointestinal symptoms, like diarrhea and vomiting, often follow an infection with this type of E. coli, leading to the subsequent development of HUS."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "a female have pain and insect crawling like feeling on legs at night which is relieved by shaking her legs .whats the doc ?\nA. pramiprexole\nB. vit b12\nC. fe tablets\nD. gabapentin"
+      },
+      {
+        "role": "assistant",
+        "content": "The symptoms described—a combination of leg pain and a crawling sensation at night, which is relieved by moving the legs—are characteristic of Restless Legs Syndrome (RLS). In treating RLS, pramipexole is a commonly used medication because it acts as a dopamine agonist and can help alleviate these uncomfortable sensations. Therefore, the most appropriate and direct choice of medication from the options provided for this situation would be:\n\nA. pramiprexole"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 55-year-old man, who underwent a kidney transplant 2 years ago, presents in septic shock. He is compliant with his immunosuppressive therapy. He does not use any drugs and is sexually active with one male partner. His complete blood count returns as follows: Hemoglobin: 13.7 g/dL, white blood cell count: 4000 cells/microliter, platelets 250,000 cells/microliter. Of note, from his differential: neutrophils: 10%, lymphocytes: 45%, and monocytes: 7%. His basic metabolic profile is notable for a creatinine remaining at his baseline of 0.9 mg/dL. The patient is started on broad spectrum antibiotics, but his condition does not improve. Fungal blood cultures are obtained and grow Candida species. Which of the following was the most-likely predisposing factor?\nA. Defective IL-2 receptor\nB. Decreased phagocytic cell count\nC. HIV infection\nD. Failure to take suppressive trimethoprim/sulfamethoxazole therapy\nE. Renal failure"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely predisposing factor for the patient’s Candida infection is \"B. Decreased phagocytic cell count.\" In this case, the low neutrophil count is a significant factor, as neutrophils play a crucial role in fighting off infections, including fungal infections like those caused by Candida species. Given the patient's immunosuppressive therapy post-kidney transplant, it's highly probable that his neutrophil count has been suppressed, leading to increased susceptibility to infections. This aligns with the scenario where decreased phagocytic capabilities due to low neutrophil levels would predispose him to such fungal infections."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 62-year-old woman is brought to the emergency department of a busy suburban hospital because of a 1-week history of nausea and vomiting. She also has had intermittent fevers and headaches during the past 5 weeks. She does not have a stiff neck or sensitivity to light. She appears tired. Her temperature is 37°C (98.6°F), pulse is 70/min, respirations are 15/min, and blood pressure is 135/85 mm Hg. She is alert and oriented to person, place, and time. Examination shows no abnormalities. A lumbar puncture is performed, and cerebrospinal fluid (CSF) is collected for analysis. On the way to the laboratory, the physician loses the CSF specimens. The physician decides that a repeat lumbar puncture should be performed. Before giving consent for the second procedure, the patient asks what the results are from the specimens obtained earlier. Which of the following responses by the physician is the most appropriate?\nA. \"\"\"I sincerely apologize; I misplaced the specimens. Thankfully, this is not a big issue because I can easily obtain more fluid.\"\"\"\nB. \"\"\"I was unable to obtain results from the earlier tests because I misplaced the specimens. I sincerely apologize for the mistake.\"\"\"\nC. \"\"\"I was not able to get the answers we needed from the first set of tests, so we need to repeat them.\"\"\"\nD. \"\"\"I sincerely apologize; the lab seems to have lost the specimens I obtained earlier.\"\"\""
+      },
+      {
+        "role": "assistant",
+        "content": "The most appropriate response by the physician is: \n\nB. \"I was unable to obtain results from the earlier tests because I misplaced the specimens. I sincerely apologize for the mistake.\"\n\nThis response ensures transparency and takes responsibility for the error, which is important for maintaining trust between the physician and the patient. It also offers a sincere apology, acknowledging the significance of the mistake without downplaying its impact on the patient."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Why might a female athlete who uses testosterone-like steroids for several months stop having normal menstrual cycles?"
+      },
+      {
+        "role": "assistant",
+        "content": "A female athlete who uses testosterone-like steroids for several months might stop having normal menstrual cycles due to the disruption of her body's hormonal balance. Testosterone is present at much lower levels in females compared to males. When a woman uses steroids that mimic testosterone, it increases her testosterone levels significantly, which can interfere with the delicate balance of hormones necessary for regulating the menstrual cycle.\n\nSpecifically, high testosterone levels can suppress the production of hormones like estrogen and progesterone, which are crucial for the normal functioning of the menstrual cycle. This hormonal imbalance can lead to irregular menstrual cycles or even cause them to stop altogether, a condition known as amenorrhea.\n\nAdditionally, the body's feedback systems for hormone regulation may reduce the production of luteinizing hormone (LH) and follicle-stimulating hormone (FSH), both essential for the menstrual cycle. Hence, the use of testosterone-like steroids disrupts these regular hormonal patterns, leading to alterations or cessation of the menstrual cycle."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "How is Mycobacterium tuberculosis classified when it shows resistance to rifampicin, isoniazid, and pyrazinamide?"
+      },
+      {
+        "role": "assistant",
+        "content": "Mycobacterium tuberculosis that shows resistance to rifampicin, isoniazid, and pyrazinamide is classified as multi-drug resistant tuberculosis (MDR-TB). The key classification factor for MDR-TB is resistance to both isoniazid and rifampicin, which are the primary drugs used in treatment. Resistance to pyrazinamide does not change the classification but can complicate treatment options."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In a cusp–embrasure relationship, the maxillary first premolar is most likely to articulate with which of the following mandibular teeth?\nA. First premolar only.\nB. First molar only.\nC. Canine and first premolar.\nD. First and second premolars."
+      },
+      {
+        "role": "assistant",
+        "content": "In a cusp–embrasure relationship, the maxillary first premolar is most likely to articulate with the mandibular first and second premolars. Thus, the correct answer is D. First and second premolars. This alignment allows for effective contact between the cusps of the maxillary premolar and the fossae and embrasures of the mandibular premolars, ensuring proper occlusion and effective chewing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Four family members present with symptoms including a burning sensation over the extremities, vomiting, diarrhea, dilated pupils, and occasional muscle twisting. What is the most likely cause of these symptoms?"
+      },
+      {
+        "role": "assistant",
+        "content": "The symptoms described—burning sensations in the extremities, vomiting, diarrhea, dilated pupils, and muscle spasms—strongly suggest poisoning due to aconitine, a toxin found in plants from the Aconitum genus, such as monkshood. These plants are highly toxic, and ingestion can cause severe neurological symptoms like those experienced by the family members. If they consumed something potentially containing Aconitum, whether through misidentification or contamination in food, it could explain the simultaneous onset of symptoms among all affected individuals. It's crucial to seek immediate medical attention in such cases, as aconitine poisoning can be life-threatening."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In the case of a three-year-old child who has ingested an overdose of a weak base antihistaminic drug that can penetrate tissue including the brain, what method can be used to accelerate urinary excretion of the drug?"
+      },
+      {
+        "role": "assistant",
+        "content": "To accelerate the urinary excretion of a weak base drug like an antihistaminic, you can make the urine more acidic. This process enhances the ionization of the drug, reducing its reabsorption in the kidneys and promoting its excretion. Substances such as ammonium chloride or ascorbic acid (vitamin C) can be administered to increase urine acidity. It's important to consider the safety and appropriate dosage for a child, so medical supervision is crucial when implementing this method."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A group of 10 people went on a picnic, and after eating sandwiches prepared by the cook, eight of them developed severe gastroenteritis within 4-6 hours. Based on this situation, which bacterium is the cook likely to carry that could have caused such rapid onset of symptoms in the diners?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the rapid onset of symptoms occurring 4-6 hours after eating the sandwiches at the picnic, it is most likely that the bacterium involved is Staphylococcus aureus. This pathogen is known for causing foodborne illness through toxins that are preformed in improperly handled or stored foods, such as sandwiches. The scenario strongly suggests that the cook, who may have been a carrier of Staphylococcus aureus, could have contaminated the food leading to the outbreak of gastroenteritis among the diners."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 30-year-old male presents with trismus, fever, and swelling that pushes the tonsils medially and spreads laterally behind the middle of the sternocleidomastoid muscle. He recently had a third molar extraction due to dental caries. What is the most likely diagnosis for his condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely diagnosis for this 30-year-old male is a parapharyngeal abscess. His symptoms, including trismus, fever, and swelling that pushes the tonsils medially with lateral extension behind the sternocleidomastoid muscle, coupled with his recent dental extraction, are consistent with an abscess in the parapharyngeal space. This condition can arise as a complication following dental procedures, especially involving the wisdom teeth, due to the anatomical proximity and potential for infection to spread from the deep dental regions into the neck spaces. It's important for him to receive prompt medical evaluation and treatment, possibly involving imaging studies to confirm the diagnosis and appropriate intervention to address the infection."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Describe the sequential steps involved in reducing a dislocated shoulder using the Modified Kocher's technique, focusing on the order of applied forces."
+      },
+      {
+        "role": "assistant",
+        "content": "The Modified Kocher's technique for reducing a dislocated shoulder involves a careful, step-by-step approach to realign the shoulder with minimal discomfort and risk of additional injury. Here's a sequential breakdown of the procedure:\n\n1. **Ensure Relaxation**: Before starting, ensure the patient is as relaxed as possible, ideally with pain relief or muscle relaxants.\n\n2. **External Rotation**: Begin by positioning the patient's arm in slight abduction with the elbow bent at a right angle. Gently apply external rotation by rotating the forearm outward, which helps align the humeral head with the glenoid cavity horizontally.\n\n3. **Gentle Traction**: Apply gentle longitudinal traction along the arm. This soft pulling motion serves to slightly separate the humeral head from any obstructions, creating room for movement without force.\n\n4. **Adduction**: While maintaining external rotation, gradually move the arm across the patient's body. This guides the humeral head towards the glenoid fossa, facilitating its repositioning.\n\n5. **Internal Rotation**: Conclude by bringing the arm across the chest gently into internal rotation. This final movement usually encourages the humeral head to securely settle back into the joint.\n\nThroughout the procedure, maintain patient comfort and execute each movement slowly and carefully to ensure a safe and successful reduction. After reduction, immobilize the shoulder to prevent re-dislocation and support healing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is a possible sign of alpha adrenergic receptor agonist activation in a child who has ingested the contents of two bottles of nasal decongestant?"
+      },
+      {
+        "role": "assistant",
+        "content": "A possible sign of alpha adrenergic receptor agonist activation in a child who has ingested the contents of two bottles of nasal decongestant is hypertension, or elevated blood pressure. This occurs because alpha adrenergic receptor agonists, like those found in nasal decongestants, cause vasoconstriction, which increases blood pressure. Additionally, other signs may include pallor due to the constriction of blood vessels."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the preferred intravenous fluid for administering quinine infusion in a patient diagnosed with chloroquine-resistant falciparum malaria?"
+      },
+      {
+        "role": "assistant",
+        "content": "The preferred intravenous fluid for administering quinine infusion in a patient diagnosed with chloroquine-resistant falciparum malaria is typically a 5% dextrose solution. This choice helps prevent hypoglycemia, which quinine can induce, while ensuring the medication's efficacy and maintaining the patient's stability. Using a 5% dextrose solution aligns with medical guidelines and is considered a safe and effective practice in such cases."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 30 year male presents with acute abdomen. What is the diagnosis based on the CT abdomen given below?\nA. Pneumoperitoneum\nB. Toxic megacolon\nC. Perforation peritonitis\nD. Bowel obstruction"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely diagnosis for a 30-year-old male presenting with acute abdomen, based on the CT abdomen findings, is D. Bowel obstruction. This diagnosis is suggested when the CT scan shows distended loops of bowel with a transition point but no free air, which would indicate an obstruction rather than a perforation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the most common cause of intermittent dysphagia that is equal for both solids and liquids?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most common cause of intermittent dysphagia that affects both solids and liquids equally is typically related to esophageal motility disorders. One of the key conditions that might exhibit such symptoms is diffuse esophageal spasm. This disorder involves irregular muscle contractions in the esophagus, which can make swallowing difficult for both solids and liquids regardless of their consistency. Such spasms may lead to episodes of chest pain as well, further underlining the esophageal origins of the difficulty in swallowing. Hence, when dysphagia presents similarly for both solids and liquids, diffuse esophageal spasm is often considered a plausible explanation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In a 1-week-old female infant presenting with vomiting, anorexia, a temperature of 102°F, and a bulging fontanel, which bacterial agent is typically responsible for this presentation?"
+      },
+      {
+        "role": "assistant",
+        "content": "In a 1-week-old female infant presenting with symptoms such as vomiting, poor feeding, fever, and a bulging fontanel, the bacterial agent most commonly responsible is Group B Streptococcus (GBS). It is a common cause of early-onset neonatal infections, which typically occur within the first week of life, often due to vertical transmission from the mother during birth. The presentation aligns well with the typical features of GBS meningitis or sepsis in newborns, making it the most likely causative agent in this scenario."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 71-year-old male is brought to the emergency room by his caretaker and presents with difficulty breathing, muscle rigidity in the face, neck, back and upper extremities, and profuse sweating. The intern notes a large wound on his head near the back of his right ear which his caretaker had bandaged up. The caretaker explains that the wound was the result of a fall while walking in his backyard. The intern performs a quick physical exam and observes increased reflexes. The patient was intubated to assist in his breathing and was given diazepam, metronidazole, and an immunoglobulin after the blood work came back. Which of the following neurotransmitters is affected in this patient?\nA. Glycine\nB. Acetylcholine\nC. Dopamine\nD. Epinephrine\nE. Serotonin"
+      },
+      {
+        "role": "assistant",
+        "content": "The neurotransmitter affected in this patient is A. Glycine. In tetanus, the toxin tetanospasmin binds to inhibitory neurons and prevents the release of neurotransmitters, primarily glycine and GABA, which are responsible for muscle relaxation, leading to the symptoms of muscle rigidity and spasms observed here."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A patient in the emergency room opens their eyes only in response to painful stimuli, speaks with inappropriate words, and moves their limbs when commanded. What is the patient's Glasgow Coma Scale (GCS) score?"
+      },
+      {
+        "role": "assistant",
+        "content": "The patient's Glasgow Coma Scale (GCS) score is 11. This is calculated by assigning a score of 2 for eye response (eyes open only to painful stimuli), a score of 3 for verbal response (inappropriate words), and a score of 6 for motor response (obeys commands). Adding these together gives a total score of 11. This score indicates that while the patient is not fully alert, they are not in a severe coma either."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Determine the stroke volume for a patient, given that their cardiac output is 5000 ml per minute and their heart rate is 70 beats per minute."
+      },
+      {
+        "role": "assistant",
+        "content": "The stroke volume for the patient is approximately 71.43 milliliters per beat. This is calculated by dividing the cardiac output (5000 ml/min) by the heart rate (70 beats/min)."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 7-year-old boy presents with multiple symptoms including difficulty swallowing, episodes of headaches with palpitations and fear, and has multiple nodules on his lips, buccal and eyelid mucosa. He also exhibits physical characteristics such as a tall, thin stature with disproportionately long arms and legs, and a lump in the area of the left thyroid lobe. Considering these clinical and physical findings, what is the most probable embryonic origin of the cells forming the lump in the thyroid area?"
+      },
+      {
+        "role": "assistant",
+        "content": "The lump in the area of the left thyroid lobe is most likely medullary thyroid carcinoma, given the symptoms and characteristics described, which align with Multiple Endocrine Neoplasia Type 2B (MEN 2B). The cells forming this carcinoma originate from parafollicular C cells, which are derived from neural crest cells. Thus, the most probable embryonic origin of the cells forming the thyroid lump is the neural crest."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A veterinary doctor experienced a fever for 15 days, and his blood culture yielded Gram-negative short bacilli which were oxidase positive. What is the likely organism grown in this culture?"
+      },
+      {
+        "role": "assistant",
+        "content": "The likely organism grown in this culture is Brucella species. The combination of a prolonged fever in a veterinary doctor, the presence of Gram-negative short bacilli in the blood culture, and the oxidase positive characteristic strongly suggests a Brucella infection. Vets are at increased risk for brucellosis due to their frequent contact with potentially infected animals, which aligns well with the presented scenario."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 41-year-old construction worker presents to the office complaining of a progressively worsening breathlessness for the last 2 months. He has no other complaints. His medical history is significant for hypertension being treated with lisinopril-hydrochlorothiazide and gastroesophageal reflux disease being treated with pantoprazole. He has a 30-pack-year smoking history and drinks alcohol on the weekends. He works mainly with insulation and drywall placing. His temperature is 37.0°C (98.6°F), the blood pressure is 144/78 mm Hg, the pulse is 72/min, and the respirations are 10/min. Upon further questioning about his employment, the patient admits that he does not regularly use a mask or other protective devices at work. Which of the following malignancies is this patient most likely at risk for?\n \nA. Mesothelioma\nB. Bronchogenic carcinoma\nC. Hepatocellular carcinoma\nD. Adenocarcinoma\nE. Aortic aneurysm"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the information provided, the patient is most likely at risk for bronchogenic carcinoma. His significant smoking history (30 pack-years) and his occupational exposure to asbestos through insulation and drywall work, especially without the regular use of protective gear, both contribute prominently to the risk of developing bronchogenic carcinoma. Although mesothelioma is strongly associated with asbestos exposure, the additional factor of heavy smoking shifts the likelihood towards bronchogenic carcinoma, which is more common when these risk factors are combined. Therefore, the correct answer is:\n\nB. Bronchogenic carcinoma"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In which condition is the use of a Levo-Norgestrel releasing intrauterine contraceptive device not considered helpful?"
+      },
+      {
+        "role": "assistant",
+        "content": "The use of a Levo-Norgestrel releasing intrauterine contraceptive device is not considered helpful in the case of certain conditions like submucosal fibroids. While the device can help reduce menstrual bleeding, it does not address the structural issues caused by fibroids themselves. Additionally, it would not be suitable for individuals with untreated pelvic infections such as active pelvic inflammatory disease or those who need protection against sexually transmitted infections (STIs), as the IUD does not provide this type of protection. It is also not indicated for systemic issues like premenstrual syndrome symptoms, where its localized hormonal effects are insufficient to manage the broader hormonal changes."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 73-year-old man presents to the emergency department with a progressively worsening abdominal pain over the past 2 months, along with nausea, vomiting, and constipation. A contrast CT scan reveals dilated loops of small bowel with a collapsed large bowel. Considering these findings, what is the most likely cause of this patient’s condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely cause of this patient's condition, given the symptoms and CT scan findings, is a small bowel obstruction due to a neoplasm. In a 73-year-old man, the possibility of a tumor causing this obstruction is significantly heightened. The progressively worsening abdominal pain, associated with nausea, vomiting, and constipation, combined with the CT findings of dilated small bowel loops and a collapsed large bowel, suggests that a tumor could be blocking the small bowel, preventing contents from passing through to the large bowel. In older adults, such obstructions are commonly caused by tumors, which could be an intrinsic tumor of the small bowel or a metastasis from another primary malignancy. Further diagnostic tests should be considered to identify the presence and type of tumor responsible for this obstruction."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What type of anemia is associated with chronic renal failure, what treatment can improve the symptoms, and how is the severity of anemia related to the progression of kidney disease?"
+      },
+      {
+        "role": "assistant",
+        "content": "The type of anemia commonly associated with chronic renal failure is normocytic, normochromic anemia. This occurs because the failing kidneys produce insufficient amounts of erythropoietin, a hormone vital for stimulating red blood cell production in the bone marrow. As a result, although the red blood cells appear normal in size and color, their overall quantity is reduced.\n\nTo improve the symptoms of anemia in chronic renal failure, treatment typically involves the use of erythropoiesis-stimulating agents (ESAs). These agents help to increase the production of red blood cells by compensating for the decreased erythropoietin levels. Additionally, iron supplementation is often necessary, as iron is an essential component of hemoglobin, which red blood cells need to transport oxygen efficiently.\n\nThe severity of anemia is closely related to the progression of kidney disease. As kidney function declines, the production of erythropoietin decreases further, leading to more severe anemia. Therefore, worsening anemia can often be an indicator that kidney disease is progressing. Monitoring and managing this anemia is crucial in the overall treatment plan for patients with chronic renal failure, as it not only impacts quality of life but can also provide insights into the underlying kidney condition."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 30-year-old man presents with fatigue and low energy, feeling down, tired, difficulty concentrating, and sleeping excessively for the last 3 years. He denies manic or hypomanic symptoms and suicidal ideation. A medication is prescribed that increases norepinephrine nerve stimulation, and after 2 weeks, he experiences dizziness, dry mouth, and constipation. Based on these side effects and his symptoms, which medication was most likely prescribed to this patient?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the patient's symptoms and the side effects he experiences after starting the medication, it is likely that he was prescribed a tricyclic antidepressant (TCA). The combination of dizziness, dry mouth, and constipation are classic side effects associated with TCAs due to their anticholinergic properties. While both SNRIs and TCAs can increase norepinephrine and lead to dizziness and dry mouth, the strong anticholinergic side effect of constipation is more characteristic of TCAs. Given these considerations, a medication like amitriptyline is most likely what was prescribed to this patient."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 27-year-old man presents with back pain that worsens in the morning and improves after work, reports a current pain level of 7/10, and has a minor decrease in air movement bilaterally at the lung bases. Given these symptoms and physical exam findings, what is the best initial step in managing his condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the symptoms and physical exam findings you described, the presentation is suggestive of inflammatory back pain, possibly ankylosing spondylitis. This is supported by the pattern of back pain that worsens in the morning and improves with activity, and the decreased air movement at the lung bases, which might be due to involvement of the costovertebral joints. \n\nThe best initial step to manage the patient's condition, considering these factors, is to confirm the suspicion of inflammatory back pain. Obtaining an X-ray of the sacroiliac joints is a reasonable first step. This imaging can help identify sacroiliitis, which is a key feature of ankylosing spondylitis. Depending on the X-ray results, further steps, such as starting NSAIDs for inflammation and pain management, and additional tests like HLA-B27, might be considered to support the diagnosis and manage the condition effectively."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A patient presents with sharp shooting retrosternal pain radiating downward, initially between the scapulae and later to the epigastric region. On examination, there is a disparity in pulse strength, with feeble lower limb pulses compared to the upper limbs. What condition does this clinical presentation most highly suggest?"
+      },
+      {
+        "role": "assistant",
+        "content": "The clinical presentation you describe most highly suggests an aortic dissection. Aortic dissection typically presents with sudden, severe, and sharp pain that can radiate from the chest to the back and further down to the abdomen as the dissection propagates along the aorta. The pain pattern, combined with the disparity in pulse strength—strong in the upper limbs but weak in the lower limbs—is indicative of compromised blood flow due to the dissection affecting the branches of the aorta that supply the lower body. These symptoms align well with this serious cardiovascular condition, which requires prompt diagnostic imaging and management."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "After discontinuing oxytocin and observing recurrent variable decelerations on the CTG with three uterine contractions in ten minutes despite a change in position and oxygen administration, what is the most appropriate next step in the management of the patient?"
+      },
+      {
+        "role": "assistant",
+        "content": "In this scenario, after discontinuing oxytocin and attempting non-invasive interventions such as repositioning and oxygen administration with no improvement in the recurrent variable decelerations on the cardiotocograph (CTG), the most appropriate next step in management is to perform an amnioinfusion. Amnioinfusion involves introducing a sterile fluid into the uterine cavity to help alleviate umbilical cord compression, which is causing the variable decelerations. This procedure can increase the amniotic fluid volume, thereby reducing pressure on the cord and potentially stabilizing the baby's condition."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the name of the classification proposed by the International Lymphoma Study Group for non-Hodgkin's lymphoma?"
+      },
+      {
+        "role": "assistant",
+        "content": "The classification for non-Hodgkin's lymphoma proposed by the International Lymphoma Study Group is known as the REAL classification, which stands for Revised European-American Lymphoma classification. This system was designed to categorize lymphomas based on a combination of morphology, immunophenotype, genetic features, and clinical characteristics."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 3-year-old boy presents with features including severe short-sightedness, tall stature, slender fingers and toes, hyperflexible finger joints, high-arched palate, and lens subluxation in the superotemporal direction. What is the genetic mutation responsible for this condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the features described, the condition is consistent with Marfan syndrome. The genetic mutation responsible for Marfan syndrome is typically found in the FBN1 gene, which encodes the protein fibrillin-1. This mutation affects connective tissue integrity, leading to the characteristics observed in the child, such as tall stature, lens subluxation, and hyperflexibility."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "60 yrs old man presents in OPD with history of opium addiction for the last 20 yrs. He has given up opium from 2 days. Withdrawal symptoms will include :\nA. Drowsiness\nB. Constricted pupil\nC. Rhinorhea\nD. Led Blood pressure"
+      },
+      {
+        "role": "assistant",
+        "content": "Withdrawal symptoms for someone who has recently stopped using opium after long-term use would typically include effects that are quite opposite to those experienced while using the drug. In this case, one of the common withdrawal symptoms is rhinorrhea, or a runny nose. Therefore, the correct answer is:\n\nC. Rhinorhea"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "During laparoscopic cholecystectomy, patient develops wheezing.  What is the next best line of management?\nA. IV ketamine\nB. IV lignocaine\nC. Bronchodilators beta 2 agonist and oxygenation\nD. Deepen plane of anaesthesia"
+      },
+      {
+        "role": "assistant",
+        "content": "During a laparoscopic cholecystectomy, if the patient develops wheezing, the next best line of management would be to deepen the plane of anesthesia. This approach addresses a common intraoperative cause of airway reactivity by ensuring adequate anesthetic depth, which can often alleviate bronchospasm. If wheezing persists after deepening anesthesia, then using bronchodilators and oxygen would be the next steps. Therefore, the most immediate and appropriate response in this surgical context is to deepen the plane of anesthesia (Option D)."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 67-year-old man presents with urinary frequency, dysuria, hematuria, weight loss, and fatigue. A cystoscopy reveals an irregular mass on the bladder wall, and a biopsy is performed. Based on histological analysis, which specific finding would indicate the worst survival prognosis?"
+      },
+      {
+        "role": "assistant",
+        "content": "The specific histological finding that would indicate the worst survival prognosis in this context is the presence of a high-grade carcinoma with muscle invasion and either the presence of an aggressive variant (such as micropapillary or neuroendocrine differentiation) or significant lymphovascular invasion. Muscle invasion suggests an advanced stage of disease, while aggressive variants and lymphovascular invasion indicate a high likelihood of rapid progression and metastasis. This combination of factors would signify a particularly poor prognosis for the patient."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 21-year-old woman presents with hair loss on her frontal scalp, irregular menses since age 17, a BMI of 28 kg/m2, facial pustules, and velvety hyperpigmentation on her axilla and groin. Her morning serum cortisol concentration is 18 μg/dL. Considering these clinical features, with which type of cells is this patient's condition most likely associated due to increased stimulation?"
+      },
+      {
+        "role": "assistant",
+        "content": "The clinical features of this 21-year-old woman—frontal scalp hair loss, irregular menses, a higher BMI, facial acne, and acanthosis nigricans—strongly suggest Polycystic Ovary Syndrome (PCOS). This condition is often linked to insulin resistance, which can lead to increased ovarian androgen production. In PCOS, the theca cells in the ovaries are particularly stimulated to produce excess androgens. Therefore, the patient's condition is most likely associated with increased stimulation of the theca cells in her ovaries."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Probability of Dr Singhla developing acute MI in his life time is 0.8, then what is the odds of developing acute MI in his life time?\nA. 64:01:00\nB. 8:01\nC. 4:01\nD. 0.086111111"
+      },
+      {
+        "role": "assistant",
+        "content": "The odds of Dr. Singhla developing an acute myocardial infarction (MI) in his lifetime, given a probability of 0.8, is 4:1. This means that for every one chance against developing an MI, there are four chances for it. Therefore, the correct option is C. 4:01."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 55-year-old man with a history of chronic alcohol use presents with vomiting blood and is found to have esophageal varices. Identify the pathologies associated with portacaval anastomoses and correctly pair each pathology with the corresponding systemic and portal veins involved."
+      },
+      {
+        "role": "assistant",
+        "content": "In the context of portal hypertension, esophageal varices, hemorrhoids, and caput medusae are common pathologies associated with portacaval anastomoses. Here's how they correlate with the specific systemic and portal veins involved:\n\n1. **Esophageal varices**: These occur due to the anastomosis between the portal vein system via the left gastric vein and the systemic circulation through the esophageal veins. When portal hypertension occurs, blood is shunted through this pathway, leading to the formation of esophageal varices, which can bleed significantly.\n\n2. **Hemorrhoids**: Specifically, internal hemorrhoids can develop from the anastomosis between the superior rectal vein, which is part of the portal circulation, and the middle and inferior rectal veins, which belong to the systemic venous system. The increased pressure can lead to the development and bleeding of these hemorrhoids.\n\n3. **Caput medusae**: This classic presentation involves prominent, dilated veins radiating from the umbilicus. It results from the anastomosis between the portal system's paraumbilical veins and the superficial veins of the anterior abdominal wall, such as the superficial epigastric veins. In portal hypertension, blood is diverted through these veins, causing them to become engorged and visible.\n\nThese portacaval anastomoses provide a path for blood to bypass the congested liver in portal hypertension, leading to the development of these distinct conditions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 35-year-old man presents with symptoms of jaundice, right upper quadrant pain, and vomiting. His ALT is elevated. He is diagnosed with HAV infection after eating at a restaurant where others were also infected. Which of the following should be done to protect his 68-year-old father and his 6-month-old son?\nA. Administer IFN-a to both\nB. Give each one dose of g-globulin\nC. Immunize both with one dose of hepatitis A vaccine\nD. Quarantine household contacts and observe"
+      },
+      {
+        "role": "assistant",
+        "content": "To protect the 68-year-old father and the 6-month-old son of the man diagnosed with hepatitis A, the best course of action is to provide passive immunization through immunoglobulin. Since the father is beyond the age where the hepatitis A vaccine is most effective and the baby is too young for the vaccine, administering immunoglobulin is the most appropriate measure. This will offer immediate protection against the virus for both the older adult and the infant.\n\nTherefore, the correct answer is:\nB. Give each one dose of g-globulin."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What psychiatric disorder is characterized by a person believing that someone of higher social status is secretly in love with them, despite evidence to the contrary?"
+      },
+      {
+        "role": "assistant",
+        "content": "The psychiatric disorder you're describing is called erotomania. This condition is characterized by the delusional belief that someone, typically of higher social status, is secretly in love with the affected individual. Despite clear evidence to the contrary, the person with erotomania maintains this belief. It is a type of delusional disorder and falls under the category of non-bizarre delusions, where the scenarios are possible but not true in reality for the individual."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In an experimental model, when a compound is centrally administered to mice and results in an increased desire for food and increased appetite, what type of compound could it be similar to?"
+      },
+      {
+        "role": "assistant",
+        "content": "The compound in question could be similar to ghrelin, neuropeptide Y, orexin, or cannabinoids, such as THC, which have known roles in increasing appetite when acting on the brain. These compounds influence various receptors related to hunger and satiety within the brain, leading to an increased desire for food. Additionally, it might involve pathways like the melanocortin system, where blocking the MC4 receptor is known to promote feeding behavior. Each of these pathways is strongly associated with stimulating appetite and could explain the increased hunger observed in your experimental model with mice."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 40-year-old male patient is experiencing slowly progressive dysphagia to both solids and liquids, regurgitation, chest pain, and weight loss over 2 months. Barium swallow, esophageal manometry, and upper GI endoscopy have been performed. Which organism is most commonly implicated in causing this condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "The symptoms and test results you've described — progressive dysphagia for both solids and liquids, regurgitation, chest pain, and weight loss, coupled with findings suggestive of esophageal motility disorder through barium swallow, esophageal manometry, and upper GI endoscopy — are classic for achalasia. Achalasia is primarily idiopathic, but in certain regions, it can be secondary to an infectious disease. The protozoan organism most commonly implicated in causing achalasia-like symptoms through an infectious route is Trypanosoma cruzi, the pathogen responsible for Chagas disease. In areas endemic to this parasite, chronic infection can lead to damage of the esophageal nerves, mimicking achalasia. Thus, in the context of an infectious cause, the organism you are looking for is indeed Trypanosoma cruzi."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 62-year-old man presents to the ED complaining of severe eye pain that started a few hours ago. The patient reports that he fell asleep while watching TV on the couch and woke up with right-sided eye pain and blurry vision. His wife drove him to the emergency room. His wife reports that since they arrived the patient has also been complaining of intense nausea. The patient denies fever, headache, or visual floaters. He has a history of hypertension, hyperlipidemia, type II diabetes mellitus, and osteoarthritis. He takes aspirin, lisinopril, metformin, atorvastatin, and over-the-counter ibuprofen. His temperature is 99°F (37.2°C), blood pressure is 135/82 mmHg, and pulse is 78/min. On physical examination, the right eye is firm with an injected conjunctiva and a mildly cloudy cornea. The pupil is dilated at 6 mm and is non-reactive to light. Ocular eye movements are intact. Vision is 20/200 in the right eye and 20/40 in the left eye. The left eye exam is unremarkable. Which of the following is the most appropriate initial treatment?\nA. Intravenous acetazolamide\nB. Retinal photocoagulation\nC. Topical epinephrine\nD. Topical prednisolone"
+      },
+      {
+        "role": "assistant",
+        "content": "The clinical presentation of this patient aligns with acute angle-closure glaucoma, characterized by sudden onset of eye pain, blurry vision, a firm eye, injected conjunctiva, a cloudy cornea, and a fixed, dilated pupil. These symptoms suggest a rapid increase in intraocular pressure, requiring prompt intervention to prevent damage to the optic nerve and preserve vision.\n\nThe most appropriate initial treatment in this scenario is to lower the intraocular pressure quickly. Acetazolamide, a carbonic anhydrase inhibitor, is effective in reducing aqueous humor production, thereby decreasing intraocular pressure. Administering acetazolamide intravenously is suitable for acute situations like this.\n\nTherefore, the most appropriate initial treatment for this patient is:\n\nA. Intravenous acetazolamide"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "The smell or odour encountered when performing autopsy on a body that has undergone established Adipocere formation is(2018)\nA. Foul, Repulsive\nB. Sweet, Rancid\nC. No Odour\nD. Pungent"
+      },
+      {
+        "role": "assistant",
+        "content": "The odour encountered when performing an autopsy on a body that has undergone established adipocere formation is typically described as \"Sweet, Rancid.\" Adipocere, often forming under moist and anaerobic conditions, alters the usual decomposition process, leading to a noticeable but distinct change in odour compared to typical decomposition, which is often associated with a foul and repulsive smell. Thus, the answer is B – Sweet, Rancid."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In psychotherapy, how would you describe the behavior of a patient who redirects feelings they have towards someone else onto their therapist, especially when triggered by something reminiscent of their past interactions?"
+      },
+      {
+        "role": "assistant",
+        "content": "In psychotherapy, the behavior you're describing is known as \"transference.\" Transference occurs when a patient redirects emotions and feelings originally associated with significant figures from their past onto their therapist. This often happens when something in the therapeutic interaction, such as a comment or behavior, triggers memories or feelings related to past experiences or relationships. Transference can involve a range of emotions, such as love, anger, or dependency, and can be both positive and negative.\n\nThe therapeutic process often explores these dynamics to help the patient gain insight into their relationships and emotional patterns. Recognizing and understanding transference can be a powerful tool in therapy, allowing for a deeper exploration of unresolved issues and facilitating personal growth and healing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "An 18-month-old girl presents with wheezing, runny nose, cough, feeding difficulties, a rectal temperature of 38.8°C (101.8°F), heart rate of 120/min, respiratory rate of 23/min, intercostal retractions, bilateral fine rales, and diffuse fine wheezing. Given these clinical findings, what is the most likely diagnosis?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely diagnosis for the 18-month-old girl, given her symptoms of wheezing, runny nose, cough, fever, and difficulty breathing, is bronchiolitis. This condition is common in young children and infants and is often caused by respiratory syncytial virus (RSV). The presence of diffuse wheezing and fine rales, along with intercostal retractions, supports this diagnosis, as bronchiolitis typically affects the small airways in the lungs, leading to these respiratory symptoms."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A patient at 30 weeks gestation presents with vaginal bleeding and ultrasonography reveals a placenta covering a portion of the internal cervical os, but she currently shows no active bleeding and has a stable fetal heart rate of 130 bpm with no accelerations or decelerations. What is the most appropriate management approach for her at this stage?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most appropriate management approach for a patient at 30 weeks gestation with placenta previa, stable condition, no active bleeding, and a stable fetal heart rate, is expectant management. This involves careful monitoring and certain precautions to prevent complications. \n\nPelvic rest should be advised, meaning she should avoid activities that might provoke bleeding, such as intercourse or heavy lifting. Since she is at 30 weeks gestation, administering corticosteroids is recommended to accelerate fetal lung maturity in case an early delivery becomes necessary. \n\nRegular follow-up with ultrasounds is important to monitor whether the placenta previa resolves, as placental position may change as the pregnancy progresses. Educating her on signs of potential complications, like vaginal bleeding or preterm labor, is crucial, so she knows to seek immediate medical attention if these occur. \n\nSince there is no active bleeding and her overall condition is stable, hospitalization is not necessary at this point, though she should be closely monitored on an outpatient basis to ensure both her safety and that of the baby."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What conditions are typically associated with nasal septal perforation?"
+      },
+      {
+        "role": "assistant",
+        "content": "Nasal septal perforation can be associated with various conditions and factors. Physical trauma, such as frequent nose picking or as a consequence of surgeries like rhinoplasty or septoplasty, can lead to perforation. Chemical causes are also significant; excessive use of nasal decongestants or drugs like cocaine is known to damage the nasal septum by affecting blood supply. Autoimmune diseases, such as Wegener's granulomatosis (now more commonly known as granulomatosis with polyangiitis) and sarcoidosis, can cause inflammation and tissue breakdown, resulting in a perforation. Infectious diseases, including syphilis and tuberculosis, can cause severe tissue necrosis leading to holes in the septum. Additionally, nose piercings can disrupt blood flow and lead to perforations. Finally, anatomical issues like a deviated septum might contribute to these problems if they affect blood supply or create structural weaknesses. Each of these factors can independently or collectively contribute to the development of a nasal septal perforation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In the context of a pregnant woman with gestational diabetes and a history of delivering large infants who suffered severe hypoglycemia, which intervention is least effective in reducing the risk of hypoglycemia in the next newborn?"
+      },
+      {
+        "role": "assistant",
+        "content": "In the scenario of a pregnant woman with gestational diabetes and a history of delivering large babies who experienced severe hypoglycemia, the least effective intervention for reducing the risk of hypoglycemia in the next newborn is maternal intravenous glucose loading before delivery. This intervention can inadvertently raise maternal blood glucose levels, potentially leading to an increase in the baby's insulin production and heightening the risk of neonatal hypoglycemia post-delivery. Instead, effective control of maternal blood glucose levels and feeding the newborn promptly after birth are more direct strategies to prevent hypoglycemia in the infant."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "When examining a sample under ultraviolet light in a forensic laboratory, if the sample exhibits a blue-white fluorescence, what is the most probable content of the sample?"
+      },
+      {
+        "role": "assistant",
+        "content": "In a forensic laboratory, if a sample exhibits a blue-white fluorescence under ultraviolet light, the most probable content of the sample is semen. This type of fluorescence is characteristic of biological materials and is commonly used in forensic investigations to detect and identify semen at crime scenes due to its distinctive glow caused by the presence of compounds like flavins and proteins."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 37-year-old man with a history of HIV and hepatitis C, non-compliant with medication, presents with acute loss of vision, slurred speech, and agitation. A T1 MRI of the brain shows asymmetric, hypointense white matter lesions. Based on these clinical findings and MRI results, which pathogen is most likely responsible for this patient's opportunistic infection?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the clinical presentation and MRI findings, the pathogen most likely responsible for the patient's opportunistic infection is the JC virus. This virus causes progressive multifocal leukoencephalopathy (PML), which is characterized by demyelinating lesions in the white matter that appear hypointense on T1-weighted MRI images. The patient's symptoms of sudden vision loss, slurred speech, and agitation align with the neurological deficits typically seen in PML, especially in the context of HIV with poor medication adherence."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 19-year-old man presents with increasing shortness of breath, mild chest pain, and occasional syncopal attacks. Upon examination, he has a systolic ejection murmur, and the Valsalva maneuver increases its intensity. Describe the first hemodynamic changes that occur during this maneuver involving the mean arterial pressure, heart rate, baroreceptor activity, and parasympathetic outflow."
+      },
+      {
+        "role": "assistant",
+        "content": "During the initial phase of the Valsalva maneuver, when the individual takes a breath and holds it while straining, several hemodynamic changes occur:\n\n1. **Mean Arterial Pressure (MAP):** Initially, there is a transient increase in mean arterial pressure. This occurs because the effort of straining against a closed airway elevates intrathoracic pressure, compressing the heart and large vessels like the aorta, leading to an initial spike in arterial pressure.\n\n2. **Baroreceptor Activity:** The increase in arterial pressure is detected by baroreceptors, which are pressure-sensitive nerve endings located in major arteries. The heightened pressure results in increased baroreceptor firing.\n\n3. **Parasympathetic Outflow:** The surge in baroreceptor activity prompts the autonomic nervous system to increase parasympathetic outflow, which attempts to decrease heart rate as a compensatory reflex to lower blood pressure.\n\n4. **Heart Rate:** As a result of increased parasympathetic activity, the heart rate initially decreases despite the rise in MAP. This is a reflexive response to the elevated blood pressure sensed by the baroreceptors.\n\nSo, during the initial phase of the Valsalva maneuver, there is a temporary increase in mean arterial pressure and baroreceptor firing, promoting a parasympathetic response that initially reduces the heart rate."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 70-year old male patient presented to the emergency department with pain in epigastrium and difficulty in breathing for 6 hours. On examination, his heart rate was 56 beats per minute and the blood pressure was 106/60 mm Hg. Chest examination was normal. The patient has been taking omeprazole for gastroesophageal reflux disease for last 6 months. What should be the intial investigation -\nA. An ECG\nB. An upper GI endoscopy\nC. Urgent ultrasound of the abdomen\nD. An x-ray chest"
+      },
+      {
+        "role": "assistant",
+        "content": "The initial investigation for a 70-year-old male patient presenting with epigastric pain and difficulty breathing, with a slow heart rate of 56 beats per minute, should be an ECG. This is to rule out any cardiac causes such as ischemia or myocardial infarction, which can present atypically, especially in older adults. An ECG is a quick, non-invasive test that provides crucial information about the heart's electrical activity and can help identify potential life-threatening conditions. Therefore, option A, an ECG, is the most appropriate initial investigation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "After completing a full course of immunization with 3 doses of tetanus toxoid, for how many years does the immunity typically last?"
+      },
+      {
+        "role": "assistant",
+        "content": "After completing a full course of immunization with 3 doses of tetanus toxoid, the immunity typically lasts for about 10 years. It's recommended to receive a booster shot every 10 years to maintain strong protection against tetanus."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Which type of tumor is associated with increased elevation of placental alkaline phosphatase in the serum and shows positive immunohistochemical staining for placental alkaline phosphatase?"
+      },
+      {
+        "role": "assistant",
+        "content": "The type of tumor associated with increased elevation of placental alkaline phosphatase (PLAP) in the serum and shows positive immunohistochemical staining for placental alkaline phosphatase is a seminoma. Seminomas are a form of testicular germ cell tumor known for exhibiting elevated levels of PLAP and positive staining in histological examination, mimicking the enzyme action observed during pregnancy."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What are the biochemical features associated with ketosis in diabetes mellitus?"
+      },
+      {
+        "role": "assistant",
+        "content": "In diabetes mellitus, particularly in cases of insulin deficiency as seen in type 1 diabetes, the body can enter a state of ketosis due to a lack of insulin to facilitate glucose uptake into cells. This results in several biochemical changes:\n\n1. **Increased production of ketone bodies**: The body starts breaking down fats for energy, leading to the production of ketone bodies such as acetoacetate, beta-hydroxybutyrate, and acetone.\n\n2. **Acid-base imbalance**: The accumulation of ketone bodies, which are acidic, can decrease blood pH, leading to a condition known as ketoacidosis. This is a dangerous state that can occur if ketosis progresses unchecked.\n\n3. **Increased anion gap**: The rising levels of ketones contribute to an elevated anion gap, a measure used to assess metabolic acidosis by comparing the concentrations of certain ions in the blood.\n\n4. **Hyperglycemia**: Elevated blood glucose levels occur because glucose is not adequately transported into cells without insulin, despite the body producing or having a high intake of glucose.\n\n5. **Fluid and electrolyte depletion**: High blood sugar levels have an osmotic effect that causes dehydration and loss of electrolytes, such as sodium and potassium. Potassium balance can be particularly affected due to compensatory shifts of potassium out of cells, which might falsely suggest normal or high levels in the blood while total body stores may be depleted.\n\nThese biochemical features highlight the critical interplay between insulin deficiency, lipid metabolism, and electrolyte balance, emphasizing the importance of insulin in homeostasis and the potential complications if its action is impaired."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 70-year-old male with a history of diabetes, hyperlipidemia, and a prior myocardial infarction presents with decreased sexual function and is prescribed a medication also used to treat pulmonary hypertension. What is the specific downstream effect of this medication on cGMP?"
+      },
+      {
+        "role": "assistant",
+        "content": "The specific downstream effect of the medication prescribed, which is likely a phosphodiesterase type 5 (PDE5) inhibitor such as sildenafil, is the increase of cyclic guanosine monophosphate (cGMP) levels. By inhibiting the enzyme PDE5, the medication prevents the breakdown of cGMP, resulting in higher cGMP levels. This leads to enhanced relaxation of smooth muscle and vasodilation, consequently improving blood flow. This mechanism effectively addresses both erectile dysfunction and pulmonary hypertension by improving circulation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A boy gets hit by a tennis ball in the eye following which he has complaints of decreased vision. Which of the following tells that blunt injury is due to the ball?\nA. Optic neuritis\nB. Pars planitis\nC. Vitreous base detachment\nD. Equatorial edema"
+      },
+      {
+        "role": "assistant",
+        "content": "The scenario describes a blunt impact to the eye caused by a tennis ball. Out of the options provided, vitreous base detachment is the one that most directly indicates a blunt injury due to its mechanical nature, which aligns with the type of force exerted by the impact of a tennis ball. The vitreous base is an area in the eye that can be affected by sudden, direct mechanical stress, leading to an injury that would directly result from such an impact. Therefore, the correct answer is:\n\nC. Vitreous base detachment"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 20-year-old female patient presents with discoloration of the upper right central incisor, which is otherwise intact and asymptomatic. What is the most likely cause of the discoloration in this patient?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely cause of the discoloration in the upper right central incisor of this 20-year-old patient is pulp necrosis, likely due to prior trauma. Even though the tooth is asymptomatic and intact, trauma can result in damage to the blood supply of the tooth pulp, leading to the death of the pulp tissue over time. This process can occur without the patient experiencing any pain, and as the pulp tissue breaks down, it can result in a darkening or discoloration of the tooth. This explanation fits well because the discoloration is localized to a single tooth, which is characteristic of trauma-related pulp necrosis. Other causes of discoloration, such as dietary habits or conditions like tetracycline staining and fluorosis, typically affect multiple teeth, making trauma-induced pulp necrosis the most plausible cause in this scenario."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What congenital anomaly is commonly associated with an imperforate anus in neonates that should be screened for during evaluation?"
+      },
+      {
+        "role": "assistant",
+        "content": "When evaluating a neonate with an imperforate anus, it is crucial to screen for cardiac anomalies. Cardiac defects are one of the common congenital anomalies associated with anorectal malformations and should be promptly assessed due to their potential impact on the newborn's health. These checks are part of a broader evaluation often guided by the VACTERL association, which includes Vertebral defects, Anal atresia, Cardiac anomalies, Tracheoesophageal fistula, Renal anomalies, and Limb abnormalities. However, due to the immediacy of potential cardiac complications, assessing for cardiac anomalies is a priority in clinical practice."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 60-year-old man, suspected of having bronchogenic carcinoma, has had tuberculosis ruled out as a diagnosis. What should be the next investigation to confirm the diagnosis of bronchogenic carcinoma?"
+      },
+      {
+        "role": "assistant",
+        "content": "The next investigation to confirm the diagnosis of bronchogenic carcinoma in a 60-year-old man would be to perform a CT-guided biopsy. This approach is particularly useful if the suspected lesion is located peripherally in the lung, as it allows for precise and minimally invasive tissue sampling. The tissue obtained from the biopsy can then be analyzed histologically to confirm the presence of carcinoma, thus establishing a definitive diagnosis."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the most likely finding on a CT scan of the head in a 35-year-old female patient named Radha, who presents with amenorrhea and galactorrhea, and has elevated prolactin levels?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely finding on a CT scan of the head in Radha's case, given her symptoms of amenorrhea and galactorrhea, along with elevated prolactin levels, would be the presence of a pituitary adenoma, specifically a prolactinoma. This is a benign tumor of the pituitary gland that secretes excess prolactin and can lead to the symptoms Radha is experiencing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 49-year-old man was brought to the emergency department with sudden-onset chest pain radiating into his neck and left arm, starting 2 hours ago. He has a history of hypercholesterolemia responsive to statins and coronary artery disease. His vital signs reveal a blood pressure of 155/90 mm Hg, pulse of 112/min, and respiratory rate of 25/min. Troponin I levels are increased, and a 12-lead ECG shows changes consistent with acute myocardial infarction. Based on these clinical findings, which coronary artery is most likely occluded?"
+      },
+      {
+        "role": "assistant",
+        "content": "Given the clinical presentation of a 49-year-old man with sudden-onset chest pain radiating to the neck and left arm, alongside a history of hypercholesterolemia and coronary artery disease, the symptoms strongly suggest an acute coronary syndrome. The increased troponin levels confirm myocardial injury, and the ECG changes indicate an acute myocardial infarction.\n\nThe chest pain radiating to the neck and left arm, combined with the acute nature of the symptoms, suggests anterior wall involvement, often associated with a blockage in the left anterior descending (LAD) artery. This artery is responsible for supplying a significant portion of the anterior wall of the heart.\n\nWhile the right coronary artery could also be involved, particularly if there were specific signs of an inferior wall MI (such as changes in ECG leads II, III, and aVF), the radiation pattern of the pain and the typical presentation lean more towards an occlusion of the LAD artery.\n\nTherefore, based on the provided clinical findings and the common patterns associated with different coronary arteries, the left anterior descending artery is most likely occluded."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 50-year-old man presented with ataxia and abnormal eye movements. Upon examination, he exhibited vertical gaze palsy. An MRI was conducted. Based on these findings, what is the likely diagnosis?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the symptoms presented—a 50-year-old man with ataxia, abnormal eye movements, and vertical gaze palsy—the most likely diagnosis is Progressive Supranuclear Palsy (PSP). PSP is a neurodegenerative condition that typically manifests around this age and is characterized by difficulties with eye movements, particularly vertical gaze, as well as issues with balance and coordination, leading to ataxia. While other conditions, such as Parinaud's syndrome due to a lesion, could also lead to vertical gaze palsy, the combination of age, the specific gaze palsy, and ataxia strongly points towards PSP as the probable diagnosis."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "You are an EMO on duty and receive a call at 11:30 PM about an unconscious patient arriving in an ambulance after 15 minutes. On assessment, you note a barely palpable radial pulse and a systolic blood pressure of 58 mm Hg, with no evidence of trauma. An ECG and a USG film are performed. What electrolyte abnormality is most likely responsible for this clinical presentation?"
+      },
+      {
+        "role": "assistant",
+        "content": "The clinical presentation you describe, with an unconscious patient, barely palpable pulse, and extremely low blood pressure, strongly suggests a significant electrolyte disturbance, and hyperkalemia is a highly probable cause. Hyperkalemia, or elevated potassium levels, can dramatically impact cardiac function, leading to severe hypotension and potentially life-threatening arrhythmias. \n\nOn an ECG, one might expect to see classic findings associated with hyperkalemia, such as peaked T waves, widened QRS complexes, and possibly a sine wave pattern in severe cases. These ECG changes occur because high potassium levels interfere with normal cardiac electrical activity.\n\nAlthough the ultrasound findings are not directly indicative of hyperkalemia, they might still hint at reduced cardiac contractility due to electrical disturbances, further supporting this electrolyte imbalance as the underlying cause.\n\nTherefore, based on the provided details, hyperkalemia is the most likely electrolyte abnormality responsible for the patient's severe hypotension and unconscious state. Prompt recognition and treatment are crucial in managing this condition to prevent further deterioration."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What additional finding is most likely to be observed in a 30-month-old boy with jaundice and pallor, anemia, reticulocytosis, increased indirect bilirubin, and red blood cells without central pallor on a peripheral blood smear?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the symptoms and laboratory findings described, such as jaundice, pallor, anemia, reticulocytosis, increased indirect bilirubin, and spherocytes seen in the blood smear, the boy's condition is highly suggestive of hereditary spherocytosis. An additional finding that is most likely to be observed in this case is increased osmotic fragility of the red blood cells. This occurs because the spherocytes, which are the malformed red blood cells characteristic of hereditary spherocytosis, are more susceptible to bursting when placed in hypotonic solutions. This increased osmotic fragility is a common diagnostic test used to confirm hereditary spherocytosis."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In a newborn with no obvious external abnormalities, what condition should be suspected if the infant fails to pass meconium within the first 48 hours of life?"
+      },
+      {
+        "role": "assistant",
+        "content": "In a newborn with no obvious external abnormalities who fails to pass meconium within the first 48 hours of life, Hirschsprung's disease should be suspected. This condition occurs when there is an absence of ganglion cells in parts of the colon, leading to a lack of proper movement in the intestines and resulting in a blockage. Hirschsprung's disease is a common cause of delayed meconium passage in newborns and would be high on the list of considerations in this scenario."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A study investigating the use of adalimumab for the relief of peripheral arthropathy in patients with psoriatic arthritis was conducted. The study utilizes a crossover design in which half of the study participants are given adalimumab for a month while the other half takes placebo. After a 2 week washout period in which no one takes any adalimumab, the group that was originally on adalimumab is given placebo for a month while the group that was originally taking placebo is given adalimumab for a month. Pain in all affected joints is assessed clinically by follow-up visits every two weeks for the duration of the study. Which of the following is true about cross-over study designs?\nA. Crossover studies avoid the ethical issue of not giving all participants access to a novel therapeutic agent\nB. Crossover studies minimize the effects of differences between participants\nC. The purpose of the washout period is to increase the length of the study to gather more data\nD. 1 and 2\nE. 2 and 3"
+      },
+      {
+        "role": "assistant",
+        "content": "D. 1 and 2"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 50-year-old man with risk factors such as smoking, hypercholesterolemia, and presenting with sudden chest pain radiating to the jaw is suspected of having an acute coronary syndrome. After administering aspirin and analyzing his ECG, what is the most appropriate immediate intervention to address his condition effectively?"
+      },
+      {
+        "role": "assistant",
+        "content": "Given the presentation of sudden chest pain radiating to the jaw in a 50-year-old man with risk factors like smoking and hypercholesterolemia, and the suspicion of an acute coronary syndrome, obtaining and analyzing the ECG is critical. If the ECG shows ST-segment elevation, it indicates a STEMI (ST-Elevation Myocardial Infarction). In this scenario, the most appropriate immediate intervention is to perform a percutaneous coronary intervention (PCI). PCI is highly effective when performed promptly, ideally within 90 minutes of first medical contact, and can significantly improve outcomes by restoring blood flow to the affected part of the heart. If PCI is not immediately available, fibrinolytic therapy may be considered as an alternative, but PCI remains the preferred and most effective intervention where feasible."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Given a 65-year-old male patient with prostate cancer that is limited to the capsule and palpable on a PR examination, diagnosed as stage T1b, what is the most appropriate treatment option?"
+      },
+      {
+        "role": "assistant",
+        "content": "For a 65-year-old male patient with stage T1b prostate cancer, where the cancer is limited to the prostate and is palpable, a radical prostatectomy is often considered a suitable treatment option. This surgical approach aims to remove the prostate and potentially cure the cancer, especially since it is still localized. At 65, if the patient is in good health, he might benefit from an aggressive treatment that aims to eliminate the cancer entirely. Radiation therapy is another viable option, especially in cases where surgery might not be preferable due to other health concerns. The final decision should be personalized and made in consultation with the healthcare team, considering the patient's overall health, preferences, and specific circumstances."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "An old patient was brought to the hospital with the history of auditory hallucinations. He states that, some unknown peoples are conspiring against him. He hears them talking on his every actions continuously. What could be the most likely diagnosis:\nA. Dementia\nB. Delusional disorders\nC. Schizophrenia\nD. Acute psychosis"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely diagnosis for the patient, given the history of auditory hallucinations and paranoid delusions of people conspiring against him, is C. Schizophrenia. This condition is characterized by a combination of hallucinations, delusions, and chronic symptoms, which align with the patient's experiences."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In a 22-year-old woman nursing her newborn who develops a tender erythematous area around the nipple of her left breast with a thick, yellow fluid draining from an open fissure, what type of inflammatory cells will most likely be abundant in the breast fluid when examined under a light microscope?"
+      },
+      {
+        "role": "assistant",
+        "content": "In the scenario described, where a 22-year-old nursing mother has developed a tender and red area around her nipple with thick, yellow fluid draining from an open fissure, the condition is likely mastitis. This is an infection commonly experienced by breastfeeding women, often caused by bacteria entering the breast tissue through cracks in the nipple. The symptoms mentioned, including pain, erythema, and discharge, support this diagnosis.\n\nIn cases of bacterial infection like mastitis, the body's immune response involves the recruitment of inflammatory cells to the site of infection. Neutrophils, a type of white blood cell, are usually the first responders to such bacterial infections. They play a critical role in combating the bacteria, and their accumulation leads to the formation of pus. Therefore, when the breast fluid is examined under a light microscope, neutrophils will most likely be abundant. These cells contribute to the thick, yellow appearance of the fluid as they engulf and digest bacteria, making neutrophils the predominant inflammatory cells expected in this scenario."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Which drug is contraindicated for the treatment of atrial fibrillation associated with Wolff-Parkinson-White syndrome?"
+      },
+      {
+        "role": "assistant",
+        "content": "Verapamil is contraindicated for the treatment of atrial fibrillation associated with Wolff-Parkinson-White syndrome. Using verapamil can lead to dangerously fast heart rhythms in this context as it may exacerbate the condition by encouraging the use of the accessory pathway, potentially causing rapid conduction to the ventricles."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A patient who is obese, diabetic, has hypertension, and is a smoker, is on anti-hypertensive and oral hypoglycemic agents, and complains of apnea during the night. Polysomnography shows five apneic episodes and one hypopneic episode per hour. Considering these findings, what is the most effective initial management strategy you would recommend for this patient?"
+      },
+      {
+        "role": "assistant",
+        "content": "For this patient, who has mild obstructive sleep apnea (OSA) alongside obesity, diabetes, hypertension, and smoking habits, the most effective initial management strategy would be to focus on lifestyle changes aimed at weight loss and smoking cessation. These interventions can significantly improve their OSA symptoms and overall health.\n\nWeight loss is particularly important as it can reduce the severity of OSA, by decreasing the amount of fat around the neck and airway, thereby reducing the frequency of apneic events. Even a modest amount of weight loss can lead to significant improvements in sleep apnea symptoms and also provide benefits for diabetes and hypertension management.\n\nSmoking cessation is crucial because smoking can increase inflammation and airway resistance, exacerbating sleep apnea symptoms. Quitting smoking also reduces cardiovascular risks, which is vital for someone with hypertension and diabetes.\n\nEncouraging these lifestyle changes addresses multiple aspects of the patient’s health and targets the root causes of their OSA, making it an effective and holistic approach. While other treatments like CPAP therapy or oral appliances might be required later if symptoms persist or worsen, starting with these lifestyle modifications is a prudent and impactful first step."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 40-year-old woman experiences urinary frequency, urgency, and pelvic pain with intermittent episodes, and her cystoscopy reveals small petechial hemorrhages throughout the bladder. Considering that urine cultures have been consistently negative, what is the most appropriate next management step to help alleviate her symptoms?"
+      },
+      {
+        "role": "assistant",
+        "content": "Considering the symptoms—urinary frequency, urgency, pelvic pain, and negative urine cultures—alongside the cystoscopy findings of petechial hemorrhages, interstitial cystitis (IC) or painful bladder syndrome is a likely diagnosis. The most appropriate next management step for alleviating the patient’s symptoms initially is to focus on lifestyle and dietary modifications.\n\nThese modifications can provide quick relief and are non-invasive. They typically include avoiding bladder irritants such as caffeine, alcohol, acidic or spicy foods, and artificial sweeteners. Patients should also prioritize stress management techniques because stress can exacerbate symptoms. Additionally, a bladder training program can gradually help increase the bladder capacity and time between voiding.\n\nThese approaches not only target symptom relief but also help establish a foundation for more specific treatments if necessary. By starting with lifestyle and dietary changes, you empower the patient to actively manage her condition while exploring additional therapies if symptoms persist or worsen."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 68-year-old woman presents to her primary care physician with a complaint of fatigue, difficulty breathing upon exertion, and crampy lower abdominal pain. She also noticed that her stools are dark. She has had essential hypertension for 20 years, for which she takes bisoprolol. Her family history is positive for type 2 diabetes mellitus. On physical examination, she looks pale. Complete blood count shows the following:\nHemoglobin  10 g/L\nMean corpuscular volume (MCV)  70 fL\nMean corpuscular hemoglobin (MCH) 25 pg/cell\nMean corpuscular hemoglobin concentration (MCHC)  27 g/dL\nRed cell distribution width 16%\nPlatelet count 350,000/mm3\nSerum ferritin 9 ng/mL\nWhich of the following is the best initial step for this patient?\nA. Intra-anal glyceryl trinitrate\nB. Double-contrast barium enema\nC. Red cell transfusion\nD. Colonoscopy\nE. Rectal hydrocortisone"
+      },
+      {
+        "role": "assistant",
+        "content": "The best initial step for this patient is D. Colonoscopy. \n\nThe key concerns in this clinical scenario are the patient's anemia, low serum ferritin level suggesting iron deficiency, and her dark stools, which may indicate gastrointestinal bleeding. Given her age and symptoms, it is crucial to rule out potential causes of chronic blood loss in the gastrointestinal tract. Colonoscopy provides a comprehensive evaluation of the colon, helping to identify any potential sources of bleeding such as tumors, polyps, or other lesions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 42-year-old man presents with intermittent, burning, epigastric pain that worsens after meals and was diagnosed with a gastric ulcer. Despite pantoprazole treatment, his symptoms persist. A stool test is positive for Helicobacter pylori. Considering his smoking habit and other lifestyle factors, what intervention, in addition to antibiotic therapy, is most likely to reduce the recurrence of his symptoms?"
+      },
+      {
+        "role": "assistant",
+        "content": "In addition to antibiotic therapy to treat the Helicobacter pylori infection, quitting smoking is the most effective intervention to reduce the recurrence of his symptoms. Smoking can significantly impair the healing of gastric ulcers and exacerbate the effects of H. pylori, so cessation would greatly aid in improving his symptoms and preventing future ulcer issues."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 32-year-old woman with a history of intravenous drug use presents with fatigue, myalgia, nausea, jaundice, and hepatosplenomegaly. Laboratory findings indicate positive hepatitis C antibody and elevated liver enzymes, while hepatitis B surface antigen is negative, and hepatitis B surface antibody and core antibody are positive. What is the most appropriate next step in the diagnosis to confirm active hepatitis C infection?"
+      },
+      {
+        "role": "assistant",
+        "content": "To confirm whether the patient has an active hepatitis C infection, the most appropriate next step is to perform a hepatitis C RNA test. This test will detect the presence of the hepatitis C virus RNA in the blood, indicating whether the virus is currently replicating and thus confirming an active infection. This step is crucial in differentiating between past exposure and an ongoing infection, which is necessary for guiding further management and treatment decisions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 25-year-old male who is IV drug user presents with a 3-week history of worsening lethargy and confusion. O/E- PR: 130bpm and BP: 120/80. CVS examination: raised JVP with large v-waves and a loud systolic murmur. A palpable, pulsatile liver is felt when hepato-jugular reflex is attempted. What type of murmur is most fitting with this patient's presentation?\nA. Functional murmur\nB. Tricuspid stenosis\nC. Pulmonary stenosis\nD. Tricuspid regurgitation"
+      },
+      {
+        "role": "assistant",
+        "content": "The symptoms and findings in this 25-year-old male, particularly the raised JVP with large v-waves, loud systolic murmur, and a palpable, pulsatile liver, strongly suggest a case of tricuspid regurgitation. This condition is consistent with the patient's history of intravenous drug use, which is a risk factor for infective endocarditis that often affects the tricuspid valve, leading to regurgitation. Therefore, the type of murmur most fitting with this patient's presentation is:\n\nD. Tricuspid regurgitation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "How should an odontogenic keratocyst with a multi-locular radiolucency in the mandible be managed to ensure thorough treatment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Managing an odontogenic keratocyst (OKC) with a multi-locular radiolucency in the mandible involves a strategic approach to ensure thorough treatment and minimize the chances of recurrence. Here's a step-by-step plan:\n\n1. **Surgical Intervention**: The primary treatment modality is surgical. Enucleation, which involves removing the cyst entirely, is often the first step. However, due to the high recurrence rate with simple enucleation, additional measures are recommended.\n\n2. **Chemical Adjuncts**: Use adjuvant treatments such as Carnoy's solution following enucleation. Carnoy's solution, a chemical agent, is applied to the bony cavity to help destroy any remaining cystic epithelial cells, thus reducing the likelihood of recurrence.\n\n3. **Peripheral Ostectomy or Curettage**: Additional surgical measures can be taken by performing a peripheral ostectomy or curettage. This involves removing a small margin of surrounding bone, which can help ensure that any potential remnants of the cyst lining are also removed.\n\n4. **Marsupialization for Large or Risky Cysts**: For particularly large lesions, or those involving critical areas where aggressive surgery might pose a risk to nearby structures, marsupialization can be considered initially. This process involves converting the cyst into a pouch, which can help reduce its size and make subsequent procedures less invasive.\n\n5. **Cryotherapy**: As an adjunct, cryotherapy can be considered where liquid nitrogen is used to freeze the bone cavity, effectively destroying residual keratocyst cells.\n\n6. **Long-term Follow-up**: Due to the risk of recurrence, diligent post-operative follow-up is crucial. This typically involves regular clinical and radiographic examinations over several years. High-resolution radiographs such as panoramic X-rays or CT scans can help monitor for any signs of recurrence.\n\nBy combining these surgical and adjunct strategies, and maintaining vigilant follow-up care, you optimize the chances of thoroughly managing an odontogenic keratocyst, especially one with complex features like a multi-locular radiolucency."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "An infant presented with a high-grade fever and respiratory distress, and the blood culture was positive, showing growth of hemolytic colonies. On Gram staining, the pathogen was identified as gram-positive cocci. In a screening test, to which agent is the suspected pathogen likely susceptible?"
+      },
+      {
+        "role": "assistant",
+        "content": "Given the scenario, the infant's symptoms and the laboratory findings suggest an infection caused by Streptococcus pneumoniae. Streptococcus pneumoniae is known for forming gram-positive cocci and can cause respiratory issues, especially in young children. In terms of a screening test for Streptococcus pneumoniae, optochin susceptibility is characteristic. Streptococcus pneumoniae is typically sensitive to optochin, which distinguishes it from other streptococci. Therefore, in a screening test, the suspected pathogen, Streptococcus pneumoniae, is likely susceptible to optochin."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 24 year old man had multiple, small hypopigmented macules on the upper chest and back for the last three months. The macules were circular, arranged around follicles and many had coalesced to form large sheets. The surface of the macules showed fine scaling. He had similar lesions one year ago which subsided with treatment. The most appropriate investigation to confirm the diagnosis is -\nA. Potassium hydroxide preparation of scales\nB. Slit skin smear from discrete macules\nC. Tzanck test\nD. Skin biopsy of coalesced macules"
+      },
+      {
+        "role": "assistant",
+        "content": "The most appropriate investigation to confirm the diagnosis of the 24-year-old man's condition, which presents as multiple, small hypopigmented macules with fine scaling, is a potassium hydroxide (KOH) preparation of scales. This test is particularly useful for identifying the causative agent of tinea versicolor, which is Malassezia, a type of yeast. Under the microscope, a KOH prep can reveal the characteristic \"spaghetti and meatballs\" appearance indicative of this fungal infection. Therefore, the correct choice is:\n\nA. Potassium hydroxide preparation of scales"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the most predictive and dangerous side effect of propranolol that necessitates its avoidance in patients diagnosed with COPD?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most predictive and dangerous side effect of propranolol that necessitates its avoidance in patients diagnosed with COPD is bronchoconstriction. Propranolol is a non-selective beta-blocker, meaning it blocks both beta-1 and beta-2 adrenergic receptors. Beta-2 receptors, primarily located in the lungs, play a crucial role in keeping the airways open. In patients with COPD, whose breathing capabilities are already compromised, blocking these receptors can lead to narrowed airways and exacerbated respiratory distress, making bronchoconstriction a particularly risky and significant side effect. Therefore, propranolol is typically avoided in these patients to prevent potential respiratory complications."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 62-year-old man with mild intermittent bronchial asthma has not seen a doctor in over 10 years and does not recall receiving any vaccines since childhood. He is sexually active with a single long-term partner. Given his age and medical history, which vaccines should he be offered to ensure he is up-to-date?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the information provided, there are several vaccines that a 62-year-old man with mild asthma should consider to ensure he is up-to-date with his vaccinations: \n\n1. **Influenza Vaccine**: He should receive the flu shot annually, especially given his age and asthma, both of which increase his risk for complications from the flu.\n\n2. **Shingles Vaccine (Shingrix)**: Since shingles poses a significant risk to adults over the age of 50, it is recommended that he receives the Shingrix vaccine. This vaccine is administered in two doses and is effective in preventing shingles and its complications.\n\n3. **Tetanus, Diphtheria, and Pertussis (Tdap) Booster**: If he hasn't had a Tdap booster in the last 10 years, he should get one. This vaccine helps protect against tetanus, diphtheria, and pertussis (whooping cough).\n\n4. **Pneumococcal Vaccines**: While pneumococcal vaccination is typically recommended for adults 65 and older, asthma may warrant earlier vaccination. He should discuss with his healthcare provider whether he should receive the pneumococcal vaccines (PCV13 and/or PPSV23) now, given his underlying condition.\n\n5. **Hepatitis B Vaccine**: Although the risk might be lower due to his stable relationship, if there's any uncertainty about his vaccination status or other risk factors present, he should discuss with his healthcare provider whether the Hepatitis B vaccine is necessary.\n\nThese recommendations should be reviewed and finalized in consultation with his healthcare provider, who can tailor the advice to his specific health needs and any other risk factors."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 29-year-old woman presents with painful swelling of her hands, morning stiffness, and involvement of the proximal interphalangeal and metacarpophalangeal joints. Her rheumatoid factor is positive while ANA is negative. Based on these clinical features, which medication is most appropriate to improve her joint pain symptoms?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the clinical features presented, the woman's symptoms are suggestive of rheumatoid arthritis, particularly given the positive rheumatoid factor and the characteristic joint involvement. For immediate relief of joint pain and inflammation, a nonsteroidal anti-inflammatory drug (NSAID) would be appropriate. NSAIDs are effective in reducing pain and inflammation in the short term. However, it's important to note that while NSAIDs can provide symptomatic relief, they do not modify the disease process. Long-term management typically involves disease-modifying antirheumatic drugs (DMARDs), like methotrexate, to control disease progression. However, for the immediate improvement of her joint pain symptoms, starting with an NSAID would be the most appropriate step."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 4-year-old girl is brought to the emergency department with a painful rash, consisting of erythema and fluid-filled bullae on her hands and lower arms, noted for their symmetrical, sharply delineated distribution and non-existence of systemic symptoms like fever or trauma. Considering the clinical presentation and the social context, what should be the most appropriate immediate action taken by the healthcare professional?"
+      },
+      {
+        "role": "assistant",
+        "content": "In this scenario, the presentation of a painful rash consisting of erythema and fluid-filled bullae on a 4-year-old's hands and arms, with no signs of systemic illness or trauma, raises the possibility of contact dermatitis or chemical exposure. Given the child's age and the location of the rash, accidental contact with an irritant or allergen is a strong consideration. However, the symmetrical and well-defined nature of the rash, combined with the child's lack of ability to clearly communicate the cause or source, warrants careful evaluation for non-accidental injuries such as chemical exposure that might occur in a context of neglect or inadequate supervision.\n\nThe immediate and primary concern should be the child's safety and well-being. While medical treatment focuses on relieving symptoms and protecting the skin, addressing potential child safety issues is crucial. Thus, the most appropriate immediate action, alongside medical evaluation and treatment, is to ensure the child is in a safe environment. This may involve alerting child protection services to investigate any potential risks or safeguarding concerns in the child's home or care setting. Engaging such services ensures a thorough assessment of the child's living conditions and safety, addressing any situations that might expose the child to harm."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 60-year-old man experiences intermittent pain in his right great toe. Joint aspiration and crystal analysis reveal thin, tapered, needle-shaped intracellular crystals that are strongly negatively birefringent, and a radiograph shows joint space narrowing of the 1st metatarsophalangeal joint with medial soft tissue swelling. What is the most likely cause of this condition based on these findings?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most likely cause of this man's condition, given the presence of needle-shaped, negatively birefringent crystals in the joint and the characteristic joint findings, is hyperuricemia. Hyperuricemia results in elevated levels of uric acid in the blood, leading to the formation of monosodium urate crystals, which deposit in joints and cause gout. The symptoms described, particularly the pain in the right great toe and the specific crystal analysis, are classic indicators of gout, which is indeed driven by high uric acid levels."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A young man with primary infertility has a semen analysis showing low volume, fructose negative ejaculate with azoospermia. What is the most useful imaging modality to evaluate the underlying cause of these findings?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most useful imaging modality to evaluate the underlying cause of low volume, fructose negative ejaculate, and azoospermia in this scenario is a transrectal ultrasound (TRUS). TRUS can provide detailed images of the prostate, seminal vesicles, and ejaculatory ducts, helping to identify any blockages or structural abnormalities that might be responsible for the patient's symptoms. This makes it an ideal tool for assessing potential ejaculatory duct obstructions, which could explain the semen analysis findings."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Based on a patient's history of ischemic heart disease, symptoms of acute abdominal pain, tenderness, abdominal distension, absent bowel sound, and maroon-colored blood in the stool, what is the likely diagnosis?"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the symptoms described—acute abdominal pain, tenderness, abdominal distension, absent bowel sounds, and maroon-colored blood in the stool—along with the patient's history of ischemic heart disease, the likely diagnosis is acute mesenteric ischemia. This condition occurs when there is a sudden reduction of blood flow to the intestines, often due to an arterial embolism or thrombosis, which aligns with the patient's cardiac history. The severe pain, bowel inactivity, and intestinal bleeding are indicative of compromised blood supply leading to tissue damage in the intestines. Prompt medical evaluation and intervention are crucial for managing this condition."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "What is the most reliable feature, other than metastasis, to differentiate a benign tumour from a malignant tumour?"
+      },
+      {
+        "role": "assistant",
+        "content": "The most reliable feature, other than metastasis, to differentiate a benign tumor from a malignant tumor is its ability to invade surrounding tissues. Benign tumors typically grow locally and do not invade neighboring tissues, maintaining a defined boundary. In contrast, malignant tumors aggressively invade adjacent tissues, disregarding normal boundaries, which is a hallmark of their malignant nature. This local invasion is a crucial indicator that pathologists use to distinguish malignant tumors from benign ones."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 41-year-old male patient has been missing his left upper molar for 5 months and requests a fixed dental prosthesis. Examination shows deep caries on the proximal surface of the adjacent tooth, while the remaining teeth are normal. What is the most appropriate treatment plan for this patient?"
+      },
+      {
+        "role": "assistant",
+        "content": "In this scenario, the most appropriate treatment plan would start with addressing the deep caries on the adjacent tooth. Restoring this tooth is essential before proceeding with any fixed prosthesis options. The restoration could involve a filling, crown, or possibly a root canal treatment if the decay is extensive.\n\nOnce the adjacent tooth is restored, there are two main paths to consider for the fixed dental prosthesis: a dental bridge or a dental implant. \n\n1. **Dental Bridge**: If the restored tooth is healthy and capable of supporting a prosthesis, a dental bridge could be an option. This approach may be less expensive and avoid surgery, but it could potentially compromise the healthy structure of adjacent teeth over time.\n\n2. **Dental Implant**: This option doesn’t require support from adjacent teeth, which preserves their integrity and potentially offers a more durable, long-term solution. However, the patient should consider factors such as cost, the need for sufficient bone support in the jaw, and their comfort with undergoing a minor surgical procedure.\n\nUltimately, after restoring the adjacent tooth, the choice between a bridge and an implant should take into account the patient's specific preferences, financial considerations, and long-term oral health goals. Given that implants typically offer greater stability and longevity, they might be preferred if the patient is amenable to the procedure and financial aspects align."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "Considering the presented laboratory and clinical findings, identify the mechanism responsible for the 55-year-old man's decreased hemoglobin levels given his history of chronic kidney disease."
+      },
+      {
+        "role": "assistant",
+        "content": "The mechanism responsible for the 55-year-old man's decreased hemoglobin levels, given his history of chronic kidney disease (CKD), is primarily the reduced production of erythropoietin. In CKD, the kidneys are impaired and do not produce sufficient erythropoietin, which is the hormone responsible for stimulating the bone marrow to produce red blood cells. Consequently, the lack of erythropoietin leads to reduced red blood cell production and results in anemia. While other factors such as iron deficiency and inflammation can contribute to anemia in CKD, the key mechanism in this scenario is the deficiency of erythropoietin due to impaired kidney function."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "An 11-year-old girl is diagnosed with mesenteric lymphadenitis, and an abdominal image shows a mass of tissue joining the inferior pole of both kidneys. Based on these findings, which renal anomaly is characterized by an association with other conditions, such as ureteropelvic junction obstruction?"
+      },
+      {
+        "role": "assistant",
+        "content": "The renal anomaly characterized by a mass of tissue joining the inferior pole of both kidneys, often associated with conditions such as ureteropelvic junction obstruction, is known as a \"horseshoe kidney.\" This congenital condition occurs when the kidneys fuse together in a U-shape during fetal development, which can lead to complications in urine drainage, among other issues."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "In a healthy 75-year-old man who is experiencing persistent bleeding from a duodenal ulcer that does not respond to medical management and endoscopic measures, what is the appropriate surgical step to manage the condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "In the situation of a healthy 75-year-old man with persistent bleeding from a duodenal ulcer refractory to medical and endoscopic management, a reasonable surgical intervention would be to perform oversewing of the ulcer combined with a procedure that addresses acid production, such as a vagotomy with either pyloroplasty or antrectomy. This approach not only aims to directly address the bleeding but also reduces the risk of ulcer recurrence by decreasing gastric acid secretion. This combination balances effective treatment of the bleeding ulcer with consideration of the patient's age and overall health, avoiding more invasive options like partial gastrectomy unless absolutely necessary."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A child with decreased levels of LH, FSH and Testosterone presents with delayed pubey. Which of the following is the most likely Diagnosis\nA. Klinfelter's syndrome\nB. Kallman's syndrome\nC. Androgen Insensitive syndrome\nD. Testicular infection"
+      },
+      {
+        "role": "assistant",
+        "content": "B. Kallman's syndrome"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "आप एक चिकित्सा सहायक हैं। रोगी के लक्षणों के आधार पर ICD-10 कोड और संभावित निदान प्रदान करें।"
+      },
+      {
+        "role": "user",
+        "content": "A 14-year-old girl with a history of recurrent shortness of breath and nonproductive cough is being treated with inhaled budesonide-formoterol. After two weeks, she presents with acute dyspnea and wheezing, a pulse rate of 95/min, and respiratory rate of 32/min. What is the most appropriate initial pharmacotherapy to address her acute symptoms?"
+      },
+      {
+        "role": "assistant",
+        "content": "In this urgent situation, the most appropriate initial pharmacotherapy for the 14-year-old girl experiencing acute asthma symptoms, such as dyspnea and wheezing, is a short-acting beta-2 agonist (SABA). Albuterol, a common SABA, should be administered because it works quickly to relax the muscles surrounding the airways, providing rapid relief from the acute bronchospasm she is experiencing. Immediate treatment with albuterol can help alleviate her symptoms effectively, making it the best initial choice in this acute scenario."
+      }
+    ]
+  }
+]

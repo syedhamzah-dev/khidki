@@ -1,0 +1,3 @@
+[
+  "tests/test_ai_smoke.py::test_risk_engine_and_pipeline_integration"
+]

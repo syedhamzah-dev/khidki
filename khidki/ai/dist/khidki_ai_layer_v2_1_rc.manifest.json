@@ -1,0 +1,375 @@
+{
+  "package_filename": "khidki_ai_layer_v2_1_rc.zip",
+  "package_version": "v2.1.0-rc1",
+  "package_size_bytes": 19457294,
+  "package_sha256": "2a6811b60540fb5f15444e427047a4307e6c7cceb629b25adec6bf283b8c84c9",
+  "model_version": "khidki-dl-v11-contextual",
+  "model_sha256": "8b6a10756cabd390068ae0817d6911330fc6cc432a28eeae1aa9160bd87c87d6",
+  "adapter_contract_version": "2.0",
+  "excludes_locked_eval_splits": true,
+  "includes_experimental_v12": false,
+  "build_timestamp": "2026-12-19T14:26:51+0530",
+  "python_runtime_target": "python3.12",
+  "dependency_versions": {
+    "jsonschema": "4.26.0",
+    "boto3": "1.45.2",
+    "pytest": "9.2.0"
+  },
+  "entry_count": 59,
+  "files": [
+    {
+      "path": "python/dataset/utterances.json",
+      "size_bytes": 245484,
+      "compressed_bytes": 14083,
+      "sha256": "64071ad2fe4acea78da4da8d846fac6f91e1776472008da009a4b536c7ed43b0"
+    },
+    {
+      "path": "python/khidki_ai/__init__.py",
+      "size_bytes": 64,
+      "compressed_bytes": 63,
+      "sha256": "0e8c549604fe299fe6a0617cfe8afd62e03192f9943afbc56c1ad0f444e9b609"
+    },
+    {
+      "path": "python/khidki_ai/bedrock_backend.py",
+      "size_bytes": 4008,
+      "compressed_bytes": 1724,
+      "sha256": "3c91b79836e2c0d4668f6ecbd5df1034cf2d7720c847615d9ded0907e3ffe841"
+    },
+    {
+      "path": "python/khidki_ai/config.py",
+      "size_bytes": 1004,
+      "compressed_bytes": 444,
+      "sha256": "9d0e2fae75cf05d994000391cfcecb4ab208f3d06ff14f003d2cf09567d7567a"
+    },
+    {
+      "path": "python/khidki_ai/conversation_manager.py",
+      "size_bytes": 27218,
+      "compressed_bytes": 8281,
+      "sha256": "2a45c5d69391cf6c00b8eb888565e850f4526397d696ce3c77c2a96a18dee7ee"
+    },
+    {
+      "path": "python/khidki_ai/cross_script.py",
+      "size_bytes": 6126,
+      "compressed_bytes": 2224,
+      "sha256": "b092835c40eb3f322e29fcb8353cc964a8a5bdd38cac0efd119352d0943896cd"
+    },
+    {
+      "path": "python/khidki_ai/dataset.py",
+      "size_bytes": 3288,
+      "compressed_bytes": 1047,
+      "sha256": "d0e1545ed1072930f9cd1f10b5dc59efd8dbb823a052d1f00bd29cf93cb01bdb"
+    },
+    {
+      "path": "python/khidki_ai/demo.py",
+      "size_bytes": 5298,
+      "compressed_bytes": 2013,
+      "sha256": "ce2ed59bd4f8c3321790a5f747376a8680104fb409de58837bed4891381fdfcf"
+    },
+    {
+      "path": "python/khidki_ai/eval.py",
+      "size_bytes": 19726,
+      "compressed_bytes": 5969,
+      "sha256": "5553339d3721204bfb28b5fe0e542860cb88e86e23ca7d90efa533c37ec2870d"
+    },
+    {
+      "path": "python/khidki_ai/evidence_spans.py",
+      "size_bytes": 4846,
+      "compressed_bytes": 1735,
+      "sha256": "82882a3f9764f2ad824a9b1522602801b7dadb14e0d5b95557846adbedb587a3"
+    },
+    {
+      "path": "python/khidki_ai/feedback_pipeline.py",
+      "size_bytes": 4020,
+      "compressed_bytes": 1486,
+      "sha256": "c71f52ef368485c6897f804247a7e5e2df546e8f9ff2dc399bd10f936a850e4a"
+    },
+    {
+      "path": "python/khidki_ai/inference_adapter.py",
+      "size_bytes": 13503,
+      "compressed_bytes": 3669,
+      "sha256": "bc37fd3e11948e4b34e18cb488b7842c72dbc114205c375310a2d790a0b9b6e9"
+    },
+    {
+      "path": "python/khidki_ai/intent_model.py",
+      "size_bytes": 4692,
+      "compressed_bytes": 1709,
+      "sha256": "113cc5da3f5fa1724135a255563a9f0bd07b0f587bc851932f9213f9a7cfede3"
+    },
+    {
+      "path": "python/khidki_ai/knowledge_rag.py",
+      "size_bytes": 10241,
+      "compressed_bytes": 3733,
+      "sha256": "6c3d07a9b71e9bb3d46dafc172a02c44ce8c80fc1bb4685001f14d8c569310c5"
+    },
+    {
+      "path": "python/khidki_ai/lexicon_backend.py",
+      "size_bytes": 29266,
+      "compressed_bytes": 8073,
+      "sha256": "2402aa0fa431655f6c2dead55ccd8116a57b51e328762501d64e3a85a3a3f177"
+    },
+    {
+      "path": "python/khidki_ai/parser.py",
+      "size_bytes": 4761,
+      "compressed_bytes": 1730,
+      "sha256": "2a28b0246506f85576a95350dfa01d2f288618086a9cb47b2fd0f9f2b16632c5"
+    },
+    {
+      "path": "python/khidki_ai/pipeline.py",
+      "size_bytes": 11453,
+      "compressed_bytes": 3191,
+      "sha256": "a20037c87424a82eb940f9aecc5eaed872e96ab04b13a5a2c6a9123538886550"
+    },
+    {
+      "path": "python/khidki_ai/postprocess.py",
+      "size_bytes": 4925,
+      "compressed_bytes": 1625,
+      "sha256": "164c1ef4b185d899ea048ce47e5d9557c97007116f15d65c5ba9fb2bde29d4ea"
+    },
+    {
+      "path": "python/khidki_ai/rag.py",
+      "size_bytes": 9102,
+      "compressed_bytes": 3072,
+      "sha256": "266f1be72be9ed7b1e94a2e1208d7d9c0d9bf5981191292a00228a5b11014ba3"
+    },
+    {
+      "path": "python/khidki_ai/schema.py",
+      "size_bytes": 5032,
+      "compressed_bytes": 1647,
+      "sha256": "2732b0e253f2f4563b002c0d1a0b31023292b7265451850392c1f12ba342f67e"
+    },
+    {
+      "path": "python/khidki_ai/seq_trainer.py",
+      "size_bytes": 21989,
+      "compressed_bytes": 6200,
+      "sha256": "22c6bf7fcac5f0507af0137c5cc777365bc49d3d1c29bbe825798ab24fa39dff"
+    },
+    {
+      "path": "python/khidki_ai/star.py",
+      "size_bytes": 21950,
+      "compressed_bytes": 6279,
+      "sha256": "e53297220351486ca9b0d92f11e880c29f09c3f27cb25eefe9f3bec935b36718"
+    },
+    {
+      "path": "python/khidki_ai/telephony.py",
+      "size_bytes": 2281,
+      "compressed_bytes": 882,
+      "sha256": "6faccb5f073063331216c187414c61c5f7839460073746c13416e951f5272fae"
+    },
+    {
+      "path": "python/khidki_ai/tenant_memory.py",
+      "size_bytes": 7803,
+      "compressed_bytes": 2304,
+      "sha256": "30a811ef1168e9a4e875ae70c040e094268d3d8eff71123d5c270f9a0301f4ef"
+    },
+    {
+      "path": "python/khidki_ai/trainer.py",
+      "size_bytes": 38481,
+      "compressed_bytes": 10756,
+      "sha256": "cb46c1ee9f486bc2455d5efc6703cadeaa912abdd6b274af967fc1b5539cece8"
+    },
+    {
+      "path": "python/khidki_ai/voice.py",
+      "size_bytes": 7120,
+      "compressed_bytes": 2468,
+      "sha256": "d6733e138ca75c6718b08a25871cd7ef16cd79134aa528478c37a9301a35e689"
+    },
+    {
+      "path": "python/khidki_ai/voice_metrics.py",
+      "size_bytes": 5249,
+      "compressed_bytes": 1790,
+      "sha256": "5b6fca370083c7106aaba39f5db4cd696383cfba4feaae98f35e86a713e9ee65"
+    },
+    {
+      "path": "python/knowledge/emergency_first_aid_registry.json",
+      "size_bytes": 10607,
+      "compressed_bytes": 3599,
+      "sha256": "7752c8ae300ffdd085862bce5e59a0b9dd4fface4d58f1dd4e16b354884a5020"
+    },
+    {
+      "path": "python/lexicon/hi_lexicon.json",
+      "size_bytes": 12345,
+      "compressed_bytes": 3196,
+      "sha256": "27ae32d28c07e8389d0784954adadf263a2294c17dd8b74e1d946fceea314b9f"
+    },
+    {
+      "path": "python/models/khidki_trained_model.json",
+      "size_bytes": 64254215,
+      "compressed_bytes": 18485905,
+      "sha256": "8b6a10756cabd390068ae0817d6911330fc6cc432a28eeae1aa9160bd87c87d6"
+    },
+    {
+      "path": "python/models/nami_intent_model.json",
+      "size_bytes": 2623038,
+      "compressed_bytes": 762647,
+      "sha256": "821f0219277228541b1421ccec7e25c27a4d8be660041bc167d85862b75591dd"
+    },
+    {
+      "path": "python/parser_handler.py",
+      "size_bytes": 5627,
+      "compressed_bytes": 1888,
+      "sha256": "3e6691a80192e04a2fc016b4799e3b206263f979f9441f04754bed4a364e8bf1"
+    },
+    {
+      "path": "python/prompts/conversation_hi.json",
+      "size_bytes": 2609,
+      "compressed_bytes": 921,
+      "sha256": "7ae2f6782e0e0c4099c4a36d03e17aa70104265cc872ed58b9bd84ecd8917743"
+    },
+    {
+      "path": "python/prompts/conversation_hi.md",
+      "size_bytes": 3961,
+      "compressed_bytes": 1854,
+      "sha256": "307d1ba7a36590c84c2e7e825abad81ae87d673730cab57d3b7aef5f2b5f0795"
+    },
+    {
+      "path": "python/prompts/extract_hi.md",
+      "size_bytes": 7052,
+      "compressed_bytes": 2592,
+      "sha256": "b408ab44a9f9c14d68dc2300ea27139e07b85940908fcdd445072243845fd9d2"
+    },
+    {
+      "path": "python/tools/__init__.py",
+      "size_bytes": 0,
+      "compressed_bytes": 2,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "python/tools/benchmark_phase3_models.py",
+      "size_bytes": 11177,
+      "compressed_bytes": 3977,
+      "sha256": "4e53b383d309792b02a5d96cfcbcad6580eb010280cae148f4a196524cdfd2c4"
+    },
+    {
+      "path": "python/tools/build_external_aug.py",
+      "size_bytes": 11714,
+      "compressed_bytes": 3793,
+      "sha256": "4e14dbfc785905b4f5fc5f4be649618564aae339ca21eeed126e5314f7d5b8f1"
+    },
+    {
+      "path": "python/tools/build_phase11_stage2_datasets.py",
+      "size_bytes": 74098,
+      "compressed_bytes": 18688,
+      "sha256": "bd2a4f75e58546fe7559ddfe405f688fddff69cad0b4bec786478546ba37ec50"
+    },
+    {
+      "path": "python/tools/build_phase1_dataset.py",
+      "size_bytes": 46258,
+      "compressed_bytes": 8180,
+      "sha256": "ca0241193198d1ccc4b268915f63ff32d70892709505bb7ea9b9cff15faa8d7e"
+    },
+    {
+      "path": "python/tools/build_phase2_benchmarks.py",
+      "size_bytes": 17093,
+      "compressed_bytes": 5656,
+      "sha256": "dbdfb47625a953aa1c3befa72c173a6bd9933a70b906d62a71630dd38f7b63d9"
+    },
+    {
+      "path": "python/tools/calibrate_phase11_stage4.py",
+      "size_bytes": 12757,
+      "compressed_bytes": 4315,
+      "sha256": "6714dc3f42464bc553b0bd108407c79b160e626334295199f230a32998064e5b"
+    },
+    {
+      "path": "python/tools/demo_phase9_scenarios.py",
+      "size_bytes": 12313,
+      "compressed_bytes": 4148,
+      "sha256": "21665bd91a8f3f40bacdcbd4c3b7f78fa320b36610061971d3a2674fe100f29b"
+    },
+    {
+      "path": "python/tools/download_external_data.py",
+      "size_bytes": 5993,
+      "compressed_bytes": 2127,
+      "sha256": "d8e06a3d4eb0ab114f62adaeb4a0a7890c1743a21298bb8297ad582d52faa8b9"
+    },
+    {
+      "path": "python/tools/eval_audio_e2e.py",
+      "size_bytes": 2912,
+      "compressed_bytes": 1289,
+      "sha256": "83afa5c853298bc09ca66dbb31a98eb8354a393b282619ee2fa674db3f1fd139"
+    },
+    {
+      "path": "python/tools/evaluate_phase11_final.py",
+      "size_bytes": 11454,
+      "compressed_bytes": 3378,
+      "sha256": "5a2d62dfe7b865641aa2bbe717dfc2e3335454e33cd904b5f759369cacc79707"
+    },
+    {
+      "path": "python/tools/experiment_phase11_stage3.py",
+      "size_bytes": 17539,
+      "compressed_bytes": 4587,
+      "sha256": "d593086c6965819469baf38745519791c978df88daf43210190e37666a8d9c61"
+    },
+    {
+      "path": "python/tools/generate_dialect_audit.py",
+      "size_bytes": 2812,
+      "compressed_bytes": 1410,
+      "sha256": "aed2e853cd981767d6d024262c7e2490ff3582b51fb34b1a759a291f83d64a96"
+    },
+    {
+      "path": "python/tools/metrics.py",
+      "size_bytes": 6079,
+      "compressed_bytes": 2356,
+      "sha256": "3034c4b38fb459d7a4541f3ad51b789242594e214836533d199490d710b292dc"
+    },
+    {
+      "path": "python/tools/train_dl_v7.py",
+      "size_bytes": 3906,
+      "compressed_bytes": 1633,
+      "sha256": "7e44f0405324939e8121d5bf48df99eb5eb311b1ee44062774b344a771f0048f"
+    },
+    {
+      "path": "python/tools/train_dl_v8.py",
+      "size_bytes": 5577,
+      "compressed_bytes": 2203,
+      "sha256": "54566bfacbdab50f57828642df6df04e79ae03718b240398f58bd5f19c0020bb"
+    },
+    {
+      "path": "python/tools/train_dl_v9.py",
+      "size_bytes": 2680,
+      "compressed_bytes": 1215,
+      "sha256": "c5be8e64b0e1f2f95fa5f2b03f2640d472473551544d2cfe237393d6cd73e786"
+    },
+    {
+      "path": "python/tools/train_nami_intent.py",
+      "size_bytes": 10554,
+      "compressed_bytes": 3748,
+      "sha256": "2a2b3157b021477e8a49bacd65e9d658a866b643613635e2bc71e79ffc30f55a"
+    },
+    {
+      "path": "python/tools/tune_dl_hit_trial.py",
+      "size_bytes": 12310,
+      "compressed_bytes": 4241,
+      "sha256": "9fb1c9efc7a82df376337261253c2429a05ab3aee198186402f2d956fd066fba"
+    },
+    {
+      "path": "python/tools/tune_hyperparams.py",
+      "size_bytes": 11705,
+      "compressed_bytes": 3857,
+      "sha256": "83809f2227dd5adf208c1533a29f299dacfcec99a8d2db406477fd52714422f2"
+    },
+    {
+      "path": "python/tools/validate_dataset.py",
+      "size_bytes": 5717,
+      "compressed_bytes": 2241,
+      "sha256": "f440ae17e4f28437abc70de0a19d32b2414173db919db406941e8b26d5cdf41c"
+    },
+    {
+      "path": "python/tools/voice_robustness_eval.py",
+      "size_bytes": 10130,
+      "compressed_bytes": 4051,
+      "sha256": "cf8ee5e30a4959288aea31429e513509c41268524abf151c70d9c99d3f72ada9"
+    },
+    {
+      "path": "python/voice_handler.py",
+      "size_bytes": 1209,
+      "compressed_bytes": 474,
+      "sha256": "8b7c4c9ef541a2f2f58db1fed9cae172d6fe0a8b182ff5a665a163e9fe54094e"
+    },
+    {
+      "path": "shared/contracts/parsed_response.schema.json",
+      "size_bytes": 1850,
+      "compressed_bytes": 616,
+      "sha256": "7137b7f1d1eaa31d1086924292f5e680d69b486b92b15ce7f4631c19d6cff81e"
+    }
+  ]
+}
